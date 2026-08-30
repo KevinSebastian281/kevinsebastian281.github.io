@@ -1,0 +1,3239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DesiSafar — Select Destinations & Build Your Journey</title>
+  <meta name="description"
+    content="Choose your dream destinations, select starting hub, travel dates, and build your custom Indian journey with DesiSafar.">
+
+  <link rel="icon" type="image/png" href="../logo/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../../css/navbar.css">
+
+  <link rel="stylesheet" href="../../css/destinations.css">
+</head>
+
+<body>
+
+  <header class="app-header" id="appHeader">
+    <div class="header-container">
+      <div class="brand-wrapper">
+        <a href="../../../page 1/index.html" class="brand-link" aria-label="DesiSafar Home">
+          <img src="../logo/logo.png" alt="DesiSafar Logo" class="brand-logo" id="brandLogo">
+        </a>
+        <a href="../../../page 1/index.html" class="back-link" id="backLink" aria-label="Return to landing page">
+          <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd"
+              d="M17 10a.75.75 0 01-.75.75H5.612l4.158 3.96a.75.75 0 11-1.04 1.08l-5.5-5.25a.75.75 0 010-1.08l5.5-5.25a.75.75 0 111.04 1.08L5.612 9.25H16.25A.75.75 0 0117 10z"
+              clip-rule="evenodd" />
+          </svg>
+          <span>Back</span>
+        </a>
+      </div>
+
+      <nav class="trip-progress-nav" aria-label="Trip Planning Stages">
+        <ol class="progress-steps">
+          <li class="step-item step-active" aria-current="step">
+            <a href="destinations.html" class="step-link">
+              <span class="step-num">01</span>
+              <span class="step-label">DESTINATIONS</span>
+            </a>
+          </li>
+          <li class="step-item step-upcoming step-disabled" id="navStepItem2">
+            <a href="../../../preference/preference.html" class="step-link step-link-disabled" id="navStep2Link" aria-disabled="true" title="Pick at least 1 destination and a departure date to unlock">
+              <span class="step-num">02</span>
+              <span class="step-label">PREFERENCES</span>
+            </a>
+          </li>
+          <li class="step-item step-upcoming step-disabled" id="navStepItem3">
+            <a href="../../../page 4/index4.html" class="step-link step-link-disabled" id="navStep3Link" aria-disabled="true" title="Complete preferences to unlock">
+              <span class="step-num">03</span>
+              <span class="step-label">ITINERARY</span>
+            </a>
+          </li>
+          <li class="step-item step-upcoming step-disabled" id="navStepItem4">
+            <a href="../../../budget/budget.html" class="step-link step-link-disabled" id="navStep4Link" aria-disabled="true" title="Complete preferences to unlock">
+              <span class="step-num">04</span>
+              <span class="step-label">BUDGET</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+
+      <div class="header-actions">
+        <a href="destinations.html" class="btn-ghost-sm" id="resetSelectionsTopBtn" title="Reset trip selections">
+          <svg class="icon-sm" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd"
+              d="M8.75 1A2.75 2.75 0 006 3.75v.443c-.795.077-1.584.176-2.365.298a.75.75 0 10.23 1.482l.149-.022.841 10.518A2.75 2.75 0 007.596 19h4.807a2.75 2.75 0 002.742-2.53l.841-10.52.149.023a.75.75 0 00.23-1.482A41.03 41.03 0 0014 4.193V3.75A2.75 2.75 0 0011.25 1h-2.5zM10 4c.84 0 1.673.025 2.5.075V3.75c0-.69-.56-1.25-1.25-1.25h-2.5c-.69 0-1.25.56-1.25 1.25v.325C8.327 4.025 9.16 4 10 4zM8.58 7.72a.75.75 0 00-1.5.06l.3 7.5a.75.75 0 101.5-.06l-.3-7.5zm4.34.06a.75.75 0 10-1.5-.06l-.3 7.5a.75.75 0 101.5.06l.3-7.5z"
+              clip-rule="evenodd" />
+          </svg>
+          <span>Reset</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-layout" id="mainContent">
+
+    <section class="hero-section">
+      <div class="hero-content">
+        <span class="hero-badge">Step 1 of 4 • Journey Builder</span>
+        <h1 class="hero-title">Where do you want to go?</h1>
+        <p class="hero-subtitle">Choose the places you want to explore. We'll help turn them into the perfect journey.
+        </p>
+      </div>
+
+      <div class="search-filter-wrapper">
+        <div class="search-bar-container">
+          <div class="search-input-box">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd"
+                d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11zM2 9a7 7 0 1112.452 4.391l3.328 3.329a.75.75 0 11-1.06 1.06l-3.329-3.328A7 7 0 012 9z"
+                clip-rule="evenodd" />
+            </svg>
+            <input type="text" id="destinationSearchInput" class="search-input"
+              placeholder="Search cities or destinations (e.g., Delhi, Goa, Munnar, Andaman, Kolkata)..."
+              autocomplete="off" aria-label="Search destinations">
+          </div>
+        </div>
+
+        <div class="category-filters-container" role="tablist" aria-label="Filter by destination category">
+          <div class="category-chips-scroll" id="categoryChipsScroll">
+            <input type="radio" name="categoryFilter" id="filter-all" class="filter-radio" checked>
+            <label for="filter-all" class="filter-chip">🗺️ All Destinations</label>
+
+            <input type="radio" name="categoryFilter" id="filter-cities" class="filter-radio">
+            <label for="filter-cities" class="filter-chip">🏙️ Cities</label>
+
+            <input type="radio" name="categoryFilter" id="filter-beaches" class="filter-radio">
+            <label for="filter-beaches" class="filter-chip">🏖️ Beaches</label>
+
+            <input type="radio" name="categoryFilter" id="filter-mountains" class="filter-radio">
+            <label for="filter-mountains" class="filter-chip">🏔️ Mountains</label>
+
+            <input type="radio" name="categoryFilter" id="filter-nature" class="filter-radio">
+            <label for="filter-nature" class="filter-chip">🌿 Nature</label>
+
+            <input type="radio" name="categoryFilter" id="filter-heritage" class="filter-radio">
+            <label for="filter-heritage" class="filter-chip">🏛️ Heritage</label>
+
+            <input type="radio" name="categoryFilter" id="filter-adventure" class="filter-radio">
+            <label for="filter-adventure" class="filter-chip">🧗 Adventure</label>
+
+            <input type="radio" name="categoryFilter" id="filter-food" class="filter-radio">
+            <label for="filter-food" class="filter-chip">🍲 Food & Culinary</label>
+
+            <input type="radio" name="categoryFilter" id="filter-spiritual" class="filter-radio">
+            <label for="filter-spiritual" class="filter-chip">🪔 Spiritual</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trip-workspace-grid">
+
+      <section class="explorer-column" aria-label="Destination Discovery Explorer">
+        <div class="explorer-header">
+          <div class="explorer-title-group">
+            <h2 class="section-heading">Destination Explorer</h2>
+            <span class="results-count" id="resultsCountBadge">22 curated destinations</span>
+          </div>
+          <span class="selection-helper">Pick up to 5 destinations for your route</span>
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+
+          <article class="destination-card" data-id="delhi" data-name="Delhi" data-state="Delhi NCR"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80"
+            data-category="cities heritage food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80"
+                alt="Delhi Red Fort and India Gate" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Delhi NCR</span>
+              <span class="card-type-badge" title="Type of place:  City"> City</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Delhi</h3>
+                <span class="card-category-indicator"> Cities</span>
+              </div>
+              <p class="card-desc">India's historic capital blending Mughal grandeur at Red Fort & Humayun's Tomb with
+                buzzing Chandni Chowk street food.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-delhi" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Delhi to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="agra" data-name="Agra" data-state="Uttar Pradesh"
+            data-duration="1–2 Days"
+            data-img="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80"
+            data-category="heritage cities food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80"
+                alt="Agra Taj Mahal sunrise" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Uttar Pradesh</span>
+              <span class="card-type-badge" title="Type of place:  Heritage"> Heritage</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Agra</h3>
+                <span class="card-category-indicator"> Heritage</span>
+              </div>
+              <p class="card-desc">Home to the magnificent ivory-white marble Taj Mahal, majestic Agra Fort, and
+                historic Mughlai culinary traditions.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 1–2 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-agra" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Agra to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="bangalore" data-name="Bangalore" data-state="Karnataka"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80"
+            data-category="cities nature food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80"
+                alt="Bangalore Vidhana Soudha and skyline" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Karnataka</span>
+              <span class="card-type-badge" title="Type of place:  City"> City</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Bangalore (Bengaluru)</h3>
+                <span class="card-category-indicator"> Cities</span>
+              </div>
+              <p class="card-desc">The vibrant Garden City and tech hub, celebrated for lush Cubbon Park, iconic craft
+                microbreweries, and filter coffee cafes.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Sep – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-bangalore" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Bangalore to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="chandigarh" data-name="Chandigarh" data-state="Punjab & Haryana"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1699888585535-104a9a029fa0?auto=format&fit=crop&w=800&q=80"
+            data-category="cities nature heritage">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1699888585535-104a9a029fa0?auto=format&fit=crop&w=800&q=80"
+                alt="Chandigarh Rock Garden and architecture" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1614687345016-9183348d8f35?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Punjab & Haryana</span>
+              <span class="card-type-badge" title="Type of place:  City"> City</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Chandigarh</h3>
+                <span class="card-category-indicator"> Cities</span>
+              </div>
+              <p class="card-desc">India's master-planned City Beautiful, featuring Le Corbusier architecture, Nek
+                Chand's Rock Garden, and serene Sukhna Lake.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-chandigarh" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Chandigarh to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="coorg" data-name="Coorg (Kodagu)" data-state="Karnataka"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=80"
+            data-category="nature mountains food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=80"
+                alt="Coorg lush coffee plantation" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Karnataka</span>
+              <span class="card-type-badge" title="Type of place:  Nature & Hills"> Nature & Hills</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Coorg (Kodagu)</h3>
+                <span class="card-category-indicator"> Nature</span>
+              </div>
+              <p class="card-desc">The Scotland of India, known for fragrant coffee and spice estates, lush rainforests,
+                misty peaks, and cascading waterfalls.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Apr</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-coorg" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Coorg to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="goa" data-name="Goa" data-state="Goa • Coastal Belt"
+            data-duration="3–5 Days"
+            data-img="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80"
+            data-category="beaches adventure food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80"
+                alt="Goa coastline and beaches" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Goa</span>
+              <span class="card-type-badge" title="Type of place:  Sea & Beach"> Sea & Beach</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Goa</h3>
+                <span class="card-category-indicator"> Beaches</span>
+              </div>
+              <p class="card-desc">Sun-drenched coastal haven renowned for its golden beaches, Portuguese heritage
+                architecture, vibrant shacks, and water sports.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Nov – Mar</span>
+                <span class="tag-pill"> 3–5 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-goa" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Goa to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="jaipur" data-name="Jaipur" data-state="Rajasthan"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80"
+            data-category="heritage cities food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80"
+                alt="Jaipur Pink City Palace" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Rajasthan</span>
+              <span class="card-type-badge" title="Type of place:  Heritage"> Heritage</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Jaipur</h3>
+                <span class="card-category-indicator"> Heritage</span>
+              </div>
+              <p class="card-desc">The magnificent Pink City of royal palaces, grand hill forts, vibrant craft bazaars,
+                and regal Rajasthani cuisine.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-jaipur" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Jaipur to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="jodhpur" data-name="Jodhpur" data-state="Rajasthan"
+            data-duration="2–3 Days"
+            data-img="https://www.holidify.com/images/bgImages/JODHPUR.jpg"
+            data-category="heritage cities food">
+            <div class="card-image-wrap">
+              <img src="https://www.holidify.com/images/bgImages/JODHPUR.jpg"
+                alt="Jodhpur Mehrangarh Fort Blue City" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Rajasthan</span>
+              <span class="card-type-badge" title="Type of place:  Heritage"> Heritage</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Jodhpur</h3>
+                <span class="card-category-indicator"> Heritage</span>
+              </div>
+              <p class="card-desc">The iconic Blue City crowned by the colossal Mehrangarh Fort, marble Jaswant Thada,
+                and rich Marwari hospitality.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-jodhpur" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Jodhpur to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="kerala" data-name="Kerala (Backwaters)" data-state="Kerala"
+            data-duration="4–6 Days"
+            data-img="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80"
+            data-category="nature beaches food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80"
+                alt="Kerala Backwaters Houseboat" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Kerala</span>
+              <span class="card-type-badge" title="Type of place:  Sea & Backwaters"> Sea & Backwaters</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Kerala (Backwaters & Coast)</h3>
+                <span class="card-category-indicator"> Nature</span>
+              </div>
+              <p class="card-desc">God's Own Country, offering tranquil palm-fringed backwater houseboats in Alleppey,
+                Fort Kochi Chinese nets, and Ayurvedic bliss.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Sep – Mar</span>
+                <span class="tag-pill"> 4–6 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-kerala" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Kerala to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="mahabaleshwar" data-name="Mahabaleshwar" data-state="Maharashtra"
+            data-duration="2–3 Days"
+            data-img="https://hellomaharashtra.in/wp-content/uploads/2023/01/Mahabaleshwar-1.jpg"
+            data-category="mountains nature food">
+            <div class="card-image-wrap">
+              <img src="https://hellomaharashtra.in/wp-content/uploads/2023/01/Mahabaleshwar-1.jpg"
+                alt="Mahabaleshwar Western Ghats viewpoints" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Maharashtra</span>
+              <span class="card-type-badge" title="Type of place:  Mountains"> Mountains</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Mahabaleshwar</h3>
+                <span class="card-category-indicator"> Mountains</span>
+              </div>
+              <p class="card-desc">Charming hill station in the Sahyadri ranges famous for sweet strawberry farms,
+                Arthur's Seat viewpoints, and Venna Lake boating.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Jun</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-mahabaleshwar" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Mahabaleshwar to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="munnar" data-name="Munnar"
+            data-state="Kerala • Western Ghats" data-duration="2–3 Days"
+            data-img="https://www.ekeralatourism.net/wp-content/uploads/2019/01/best-time-munnar.jpg"
+            data-category="mountains nature food">
+            <div class="card-image-wrap">
+              <img src="https://www.ekeralatourism.net/wp-content/uploads/2019/01/best-time-munnar.jpg"
+                alt="Munnar rolling green tea hills" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Kerala</span>
+              <span class="card-type-badge" title="Type of place:  Mountains"> Mountains</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Munnar</h3>
+                <span class="card-category-indicator"> Mountains</span>
+              </div>
+              <p class="card-desc">Rolling emerald tea plantations, mist-covered valleys, and aromatic spice gardens
+                nestled in the Western Ghats.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Sep – May</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-munnar" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Munnar to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="mussoorie" data-name="Mussoorie" data-state="Uttarakhand"
+            data-duration="2–3 Days"
+            data-img="https://www.holidify.com/images/bgImages/MUSSOORIE.jpg"
+            data-category="mountains nature adventure">
+            <div class="card-image-wrap">
+              <img src="https://www.holidify.com/images/bgImages/MUSSOORIE.jpg"
+                alt="Mussoorie Queen of the Hills" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1597040663342-45b6af3d91a5?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Uttarakhand</span>
+              <span class="card-type-badge" title="Type of place:  Mountains"> Mountains</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Mussoorie</h3>
+                <span class="card-category-indicator"> Mountains</span>
+              </div>
+              <p class="card-desc">The Queen of the Hills offering dramatic views of the Doon Valley, Kempty Falls,
+                vintage Mall Road, and George Everest peak.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Mar – Jun & Sep – Nov</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-mussoorie" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Mussoorie to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="mysore" data-name="Mysore (Mysuru)" data-state="Karnataka"
+            data-duration="1–2 Days"
+            data-img="https://wallpapercave.com/wp/wp8551388.jpg"
+            data-category="heritage cities food">
+            <div class="card-image-wrap">
+              <img src="https://wallpapercave.com/wp/wp8551388.jpg"
+                alt="Mysore Palace illuminated at night" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Karnataka</span>
+              <span class="card-type-badge" title="Type of place:  Heritage"> Heritage</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Mysore (Mysuru)</h3>
+                <span class="card-category-indicator"> Heritage</span>
+              </div>
+              <p class="card-desc">City of Palaces, renowned for the dazzlingly illuminated Mysore Palace,
+                Chamundeshwari Temple, Mysore Pak, and silk weaving.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 1–2 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-mysore" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Mysore to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="ooty" data-name="Ooty" data-state="Tamil Nadu"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80"
+            data-category="mountains nature heritage">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80"
+                alt="Ooty Nilgiri tea estates" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Tamil Nadu</span>
+              <span class="card-type-badge" title="Type of place:  Mountains"> Mountains</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Ooty</h3>
+                <span class="card-category-indicator"> Mountains</span>
+              </div>
+              <p class="card-desc">Queen of Hill Stations in the Nilgiri Mountains, famed for heritage toy train rides,
+                botanical gardens, and eucalyptus breezes.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Jun</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-ooty" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Ooty to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="pondicherry" data-name="Pondicherry" data-state="Puducherry"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80"
+            data-category="beaches heritage food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80"
+                alt="Pondicherry French Quarter villa" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Puducherry</span>
+              <span class="card-type-badge" title="Type of place:  Sea & Coast"> Sea & Coast</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Pondicherry</h3>
+                <span class="card-category-indicator"> Beaches</span>
+              </div>
+              <p class="card-desc">A charming coastal town blending mustard-yellow French colonial villas, bougainvillea
+                streets, chic cafes, and Auroville.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-pondicherry" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Pondicherry to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="pune" data-name="Pune" data-state="Maharashtra"
+            data-duration="2–3 Days"
+            data-img="https://www.indiatravel.app/wp-content/uploads/2024/04/pune-historical-landmarks-1024x585.jpg"
+            data-category="cities heritage food">
+            <div class="card-image-wrap">
+              <img src="https://www.indiatravel.app/wp-content/uploads/2024/04/pune-historical-landmarks-1024x585.jpg"
+                alt="Pune Shaniwar Wada and cityscape" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Maharashtra</span>
+              <span class="card-type-badge" title="Type of place:  City"> City</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Pune</h3>
+                <span class="card-category-indicator"> Cities</span>
+              </div>
+              <p class="card-desc">The cultural capital of Maharashtra, featuring the historic Shaniwar Wada, Aga Khan
+                Palace, Sinhagad Fort, and vibrant student cafes.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Jul – Feb</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-pune" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Pune to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="rishikesh" data-name="Rishikesh" data-state="Uttarakhand"
+            data-duration="2–4 Days"
+            data-img="https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=800&q=80"
+            data-category="adventure spiritual nature">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=800&q=80"
+                alt="Rishikesh Ganga River suspension bridge" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600100397608-f010f4441580?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Uttarakhand</span>
+              <span class="card-type-badge" title="Type of place:  Adventure"> Adventure</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Rishikesh</h3>
+                <span class="card-category-indicator"> Adventure</span>
+              </div>
+              <p class="card-desc">Yoga Capital of the World along the turquoise emerald Ganga, famous for white-water
+                rafting, cliff jumping, and Parmarth Ganga Aarti.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Sep – May</span>
+                <span class="tag-pill"> 2–4 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-rishikesh" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Rishikesh to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="udaipur" data-name="Udaipur" data-state="Rajasthan"
+            data-duration="2–3 Days"
+            data-img="https://images.unsplash.com/photo-1615836245337-f5b9b2303f10?auto=format&fit=crop&w=800&q=80"
+            data-category="heritage nature food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1615836245337-f5b9b2303f10?auto=format&fit=crop&w=800&q=80"
+                alt="Udaipur Lake Pichola Palace" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Rajasthan</span>
+              <span class="card-type-badge" title="Type of place:  Heritage"> Heritage</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Udaipur</h3>
+                <span class="card-category-indicator"> Heritage</span>
+              </div>
+              <p class="card-desc">The romantic City of Lakes with gleaming marble palaces, sunset boat cruises on Lake
+                Pichola, and rooftop dining.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-udaipur" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Udaipur to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="varanasi" data-name="Varanasi" data-state="Uttar Pradesh"
+            data-duration="2–3 Days"
+            data-img="https://cdn.audleytravel.com/4767/3405/79/209236-the-ghats-varanasi.jpg"
+            data-category="spiritual heritage food">
+            <div class="card-image-wrap">
+              <img src="https://cdn.audleytravel.com/4767/3405/79/209236-the-ghats-varanasi.jpg"
+                alt="Varanasi Ganga Ghats Evening Aarti" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Uttar Pradesh</span>
+              <span class="card-type-badge" title="Type of place:  Spiritual"> Spiritual</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Varanasi</h3>
+                <span class="card-category-indicator"> Spiritual</span>
+              </div>
+              <p class="card-desc">One of the world's oldest living cities on the sacred Ganges, famous for ancient
+                ghats, evocative evening aartis, and Banarasi silk.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–3 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-varanasi" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Varanasi to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="kolkata" data-name="Kolkata" data-state="West Bengal"
+            data-duration="2–4 Days"
+            data-img="https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=800&q=80"
+            data-category="cities heritage food">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=800&q=80"
+                alt="Kolkata Victoria Memorial and Howrah Bridge" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">West Bengal</span>
+              <span class="card-type-badge" title="Type of place:  City"> City</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Kolkata</h3>
+                <span class="card-category-indicator"> Cities</span>
+              </div>
+              <p class="card-desc">The cultural City of Joy with grand British colonial landmarks like Victoria
+                Memorial, the iconic Howrah Bridge, and legendary street sweets.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – Mar</span>
+                <span class="tag-pill"> 2–4 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-kolkata" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Kolkata to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="mumbai" data-name="Mumbai" data-state="Maharashtra"
+            data-duration="2–4 Days"
+            data-img="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80"
+            data-category="cities food heritage">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80"
+                alt="Mumbai Gateway of India Marine Drive" class="card-img" loading="lazy">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Maharashtra</span>
+              <span class="card-type-badge" title="Type of place:  Coastal City"> Coastal City</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Mumbai</h3>
+                <span class="card-category-indicator"> Cities</span>
+              </div>
+              <p class="card-desc">India's dynamic maximum city featuring iconic colonial architecture, Marine Drive
+                sunset promenades, Bollywood, and street food.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Nov – Feb</span>
+                <span class="tag-pill"> 2–4 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-mumbai" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Mumbai to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="destination-card" data-id="andaman-nicobar" data-name="Andaman & Nicobar"
+            data-state="Andaman & Nicobar Islands" data-duration="4–7 Days"
+            data-img="https://www.tripplannersindia.com/assets/blog/images/beachesinandaman/best_beaches_in_andaman_and_nicobar_islands.webp"
+            data-category="beaches adventure nature">
+            <div class="card-image-wrap">
+              <img src="https://www.tripplannersindia.com/assets/blog/images/beachesinandaman/best_beaches_in_andaman_and_nicobar_islands.webp"
+                alt="Andaman Radhanagar Beach and coral waters" class="card-img" loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80';">
+              <div class="card-image-overlay"></div>
+              <span class="card-state-pill">Andaman & Nicobar</span>
+              <span class="card-type-badge" title="Type of place:  Sea & Islands"> Sea & Islands</span>
+            </div>
+            <div class="card-content">
+              <div class="card-header-row">
+                <h3 class="card-title">Andaman & Nicobar</h3>
+                <span class="card-category-indicator"> Beaches</span>
+              </div>
+              <p class="card-desc">Pristine tropical paradise with crystal-clear turquoise waters, white sand Radhanagar
+                Beach, scuba diving among coral reefs, and historic Cellular Jail.</p>
+              <div class="card-meta-row">
+                <span class="tag-pill"> Oct – May</span>
+                <span class="tag-pill"> 4–7 Days</span>
+              </div>
+              <div class="card-actions-row">
+                <a href="#modal-andaman-nicobar" class="card-btn-view">View Details</a>
+                <button type="button" class="card-btn-add" aria-label="Add Andaman & Nicobar to trip">
+                  <span class="btn-icon">+</span>
+                  <span>Add</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <aside class="trip-builder-column" aria-label="Your Selected Trip Route">
+        <div class="trip-card-panel" id="tripCardPanel">
+
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Your Trip</h2>
+              <p class="panel-subtitle">Build your route & travel details</p>
+            </div>
+            <span class="destination-limit-badge" id="destCountBadge">0 / 5 Selected</span>
+          </div>
+
+          <form class="trip-config-form" id="tripConfigForm" action="../../../preference/preference.html" method="GET">
+
+            <div class="form-group" id="startLocationGroup">
+              <label for="startLocationInput" class="form-label">
+                <span class="label-icon"></span>
+                <span>Where are you starting from?</span>
+              </label>
+              <div class="input-with-autocomplete">
+                <input type="text" id="startLocationInput" name="start_location" class="form-input"
+                  placeholder="Type or pick starting city / airport / station..." list="startingCitiesList" value="" autocomplete="off">
+                <datalist id="startingCitiesList">
+                  <option value="Delhi (Indira Gandhi Int'l Airport - DEL), NCR">Major National Gateway</option>
+                  <option value="Mumbai (CSMIA Airport / CSMT), Maharashtra">Major National Gateway</option>
+                  <option value="Bengaluru (Kempegowda Int'l Airport - BLR), Karnataka">Major National Gateway</option>
+                  <option value="Kolkata (Netaji Subhash Airport - CCU), West Bengal">Major National Gateway</option>
+                  <option value="Chennai (Chennai Int'l Airport - MAA), Tamil Nadu">Major National Gateway</option>
+                  <option value="Hyderabad (RGIA Airport), Telangana">Major National Gateway</option>
+                  <option value="Kochi (Cochin Int'l Airport - COK), Kerala">Major National Gateway</option>
+                  <option value="Pune Junction / Airport, Maharashtra">Major National Gateway</option>
+                  <option value="Jaipur International Airport (JAI), Rajasthan">Major National Gateway</option>
+                  <option value="Chandigarh (IXC Airport), Punjab/Haryana">Northern Gateway</option>
+                  <option value="Goa (Dabolim / Mopa Airport), Goa">Coastal Gateway</option>
+                  <option value="Port Blair (Veer Savarkar Airport), Andaman">Island Gateway</option>
+                </datalist>
+              </div>
+              <small class="field-hint">Select destinations to see suggested nearby airports & rail hubs, or type any city.</small>
+            </div>
+
+            <div class="route-builder-section">
+              <div class="route-section-header">
+                <span class="route-header-label">Selected Route Sequence</span>
+                <span class="route-reorder-hint">Planned stops</span>
+              </div>
+
+              <div class="start-hub-node" id="startHubNode">
+                <div class="node-indicator">
+                  <span class="hub-dot"></span>
+                  <span class="connector-line"></span>
+                </div>
+                <div class="hub-info">
+                  <span class="hub-type">STARTING POINT</span>
+                  <span class="hub-name" id="displayStartCity">Flexible / Select Starting Point</span>
+                </div>
+              </div>
+
+              <div class="selected-destinations-list" id="selectedDestinationsList">
+                <div class="empty-selection-placeholder" style="padding: 24px 16px; text-align: center; color: var(--text-muted); background: var(--surface-subtle); border-radius: var(--radius-md); border: 1.5px dashed var(--border-subtle);">
+                  <span style="font-size: 1.5rem; display: block; margin-bottom: 6px;"></span>
+                  <strong style="font-size: 0.875rem; color: var(--navy-800); display: block;">No destinations selected</strong>
+                  <span style="font-size: 0.8125rem;">Click '+ Add' on any destination card to build your custom itinerary.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row-dates">
+              <div class="form-group" id="departureGroup">
+                <label for="departureDateInput" class="form-label">
+                  <span class="label-icon"></span>
+                  <span>Departure Date</span>
+                  <span class="required-star">*</span>
+                </label>
+                <input type="date" id="departureDateInput" name="departure_date" class="form-input date-input"
+                  value="" placeholder="YYYY-MM-DD" required>
+              </div>
+
+              <div class="form-group" id="returnGroup">
+                <label for="returnDateInput" class="form-label">
+                  <span class="label-icon"></span>
+                  <span>Return Date</span>
+                </label>
+                <input type="date" id="returnDateInput" name="return_date" class="form-input date-input"
+                  value="" placeholder="YYYY-MM-DD">
+              </div>
+            </div>
+
+            <div class="trip-duration-display" id="tripDurationDisplay" style="display: flex;">
+              <span class="duration-icon"></span>
+              <span class="duration-text" id="durationText">Dates flexible · Pick places to compute days</span>
+            </div>
+
+            <div class="form-group travellers-counter-group" id="travellersGroup">
+              <label class="form-label" for="travellersInput">
+                <span class="label-icon"></span>
+                <span>Number of Travellers</span>
+                <span class="required-star">*</span>
+              </label>
+              <div class="stepper-box">
+                <input type="number" id="travellersInput" name="travellers" class="form-input text-center" min="1"
+                  max="20" value="4" style="font-weight: 700; font-size: 1.125rem;">
+                <span class="traveller-sublabel">travellers</span>
+              </div>
+              <small class="field-hint">Used for group coordination and split budget estimations.</small>
+            </div>
+
+            <div class="smart-advisory-banner" id="smartAdvisoryBanner" role="note" style="display: flex;">
+              <span class="advisory-icon"></span>
+              <div class="advisory-text" id="advisoryText">
+                <strong>Optimal Route Pace:</strong> Pick at least 1 destination to customize your preferences.
+              </div>
+            </div>
+
+            <div class="route-summary-box" id="routeSummaryBox">
+              <div class="summary-stat">
+                <span class="stat-number" id="summaryDestCount">0</span>
+                <span class="stat-label">Destinations</span>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-stat">
+                <span class="stat-number" id="summaryDaysCount">0</span>
+                <span class="stat-label">Days</span>
+              </div>
+              <div class="summary-divider"></div>
+              <div class="summary-stat">
+                <span class="stat-number" id="summaryTravellerCount">4</span>
+                <span class="stat-label">Travellers</span>
+              </div>
+            </div>
+
+            <div class="panel-footer-actions">
+              <button type="button" id="resetTripSelectionsBtn" class="btn-link-subtle">
+                Reset trip selections
+              </button>
+            </div>
+
+          </form>
+        </div>
+      </aside>
+
+    </div>
+
+  </main>
+
+  <footer class="sticky-action-bar" id="stickyActionBar">
+    <div class="action-bar-container">
+      <div class="trip-live-summary">
+        <div class="summary-badge-pill" id="liveSummaryPill">
+          <span class="pulse-indicator"></span>
+          <span class="summary-headline" id="stickySummaryHeadline">0 destinations · 4 travellers</span>
+        </div>
+        <span class="summary-subtext">Next: Customise your travel pace & preferences</span>
+      </div>
+
+      <div class="action-buttons-group">
+        <button type="button" class="btn-primary-cta" id="continueToPreferencesBtn">
+          <span>Continue to Preferences</span>
+          <svg class="cta-arrow" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd"
+              d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z"
+              clip-rule="evenodd" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-delhi">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80"
+          alt="Delhi" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Delhi NCR, India</span>
+          <h2 class="modal-title">Delhi</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">India's vibrant capital seamlessly blends centuries of Mughal imperial heritage
+            at the Red Fort and Humayun's Tomb with wide Lutyens' boulevards and unforgettable culinary streets.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Historic & Lively</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Red Fort, Qutub Minar & Humayun's Tomb UNESCO trail</li>
+            <li class="highlight-item">Chandni Chowk rickshaw ride & Paranthe Wali Gali</li>
+            <li class="highlight-item">Evening light walk around India Gate & Kartavya Path</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="delhi"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-agra">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80"
+          alt="Agra" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Uttar Pradesh, India</span>
+          <h2 class="modal-title">Agra</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The jewel of India's Golden Triangle, celebrated globally for the white marble
+            Taj Mahal, colossal Agra Fort, Fatehpur Sikri, and rich royal Mughlai cuisine.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">1 – 2 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Regal & Timeless</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Sunrise viewing of the Taj Mahal from Mehtab Bagh</li>
+            <li class="highlight-item">Grand red sandstone pavilions of Agra Fort</li>
+            <li class="highlight-item">Tasting authentic Agra Petha and Mughlai kebabs</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="agra"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-bangalore">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80"
+          alt="Bangalore" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Karnataka, India</span>
+          <h2 class="modal-title">Bangalore (Bengaluru)</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">India's Silicon Valley and Garden City, famous for pleasant year-round weather,
+            sprawling botanical gardens, buzzing microbrewery culture, and legendary South Indian breakfast
+            institutions.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Sep – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Modern & Green</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Lalbagh Glass House & Cubbon Park bamboo walk</li>
+            <li class="highlight-item">Indiranagar & Koramangala craft breweries trail</li>
+            <li class="highlight-item">Crispy butter masala dosas at Vidyarthi Bhavan or CTR</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="bangalore"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-chandigarh">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1699888585535-104a9a029fa0?auto=format&fit=crop&w=800&q=80"
+          alt="Chandigarh" class="modal-hero-img"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1614687345016-9183348d8f35?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Punjab & Haryana, India</span>
+          <h2 class="modal-title">Chandigarh</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Heritage</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">India's first planned modernist city designed by Le Corbusier, renowned for its
+            broad tree-lined avenues, iconic Rock Garden, serene Sukhna Lake, and rich Punjabi hospitality.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Clean & Orderly</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Nek Chand's visionary recycled Rock Garden</li>
+            <li class="highlight-item">Sunset boating & jogging around Sukhna Lake</li>
+            <li class="highlight-item">Zakir Hussain Rose Garden & Capitol Complex UNESCO tour</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="chandigarh"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-coorg">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=80"
+          alt="Coorg" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Karnataka, India</span>
+          <h2 class="modal-title">Coorg (Kodagu)</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Mountains</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The Scotland of India, known for fragrant coffee and spice plantations, lush
+            rainforests, misty peaks, cascading waterfalls, and distinct Kodava cuisine.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Apr</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Lush & Aromatic</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Coffee plantation estate stay & tasting</li>
+            <li class="highlight-item">Abbey Falls & Raja's Seat sunset</li>
+            <li class="highlight-item">Namdroling Golden Temple monastery visit</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="coorg"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-goa">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80"
+          alt="Goa" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Goa, India</span>
+          <h2 class="modal-title">Goa</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Beaches</span>
+          <span class="tag-pill"> Adventure</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">Sun-drenched coastal haven renowned for its golden beaches, Portuguese heritage
+            architecture, vibrant beach shacks, and exhilarating water sports.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Nov – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">3 – 5 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Coastal & Lively</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Sunset at Anjuna, Palolem & Cola Beach lagoon</li>
+            <li class="highlight-item">Heritage Latin Quarter walk in Fontainhas, Panaji</li>
+            <li class="highlight-item">Authentic Goan fish curry, cafreal & beachside music</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="goa"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-jaipur">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80"
+          alt="Jaipur" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Rajasthan, India</span>
+          <h2 class="modal-title">Jaipur</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The magnificent Pink City of royal palaces, grand hill forts, vibrant craft
+            bazaars, and regal Rajasthani cuisine.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Royal & Regal</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Amber Fort elephant ramparts & mirror palace</li>
+            <li class="highlight-item">Hawa Mahal & City Palace museum</li>
+            <li class="highlight-item">Sunset point at Nahargarh Fort overlooking the city</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="jaipur"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-jodhpur">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://www.holidify.com/images/bgImages/JODHPUR.jpg"
+          alt="Jodhpur Mehrangarh Fort" class="modal-hero-img"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Rajasthan, India</span>
+          <h2 class="modal-title">Jodhpur</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The legendary Blue City of Rajasthan, dominated by the colossal Mehrangarh Fort
+            towering over indigo-painted havelis and vibrant spice markets.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Dramatic & Indigo</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Mehrangarh Fort ramparts & Flying Fox zipline</li>
+            <li class="highlight-item">Blue city walking tour through Navchokiya</li>
+            <li class="highlight-item">Jaswant Thada cenotaphs & Umaid Bhawan Palace</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="jodhpur"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-kerala">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80"
+          alt="Kerala" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Kerala, India</span>
+          <h2 class="modal-title">Kerala (Backwaters & Coast)</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Beaches</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">God's Own Country, famed for serene palm-fringed backwater lagoons in Alleppey,
+            Fort Kochi's historic Chinese fishing nets, Kathakali dance, and Ayurvedic wellness.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Sep – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">4 – 6 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Peaceful & Tropical</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Overnight luxury houseboat stay on Alleppey backwaters</li>
+            <li class="highlight-item">Fort Kochi Chinese fishing nets & Mattancherry art cafes</li>
+            <li class="highlight-item">Authentic banana leaf Sadhya & Kerala Ayurvedic spa</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="kerala"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-mahabaleshwar">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://hellomaharashtra.in/wp-content/uploads/2023/01/Mahabaleshwar-1.jpg"
+          alt="Mahabaleshwar Western Ghats" class="modal-hero-img"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1627894483216-2138af692e32?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Maharashtra, India</span>
+          <h2 class="modal-title">Mahabaleshwar</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Mountains</span>
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">A scenic hill retreat nestled in the Western Ghats of Maharashtra, famous for
+            lush strawberry valleys, Arthur's Seat viewpoints, Venna Lake boating, and Pratapgad Fort.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Jun</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Refreshing & Scenic</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Fresh organic strawberries with cream at Mapro Garden</li>
+            <li class="highlight-item">Panoramic canyon views from Arthur's Seat & Kate's Point</li>
+            <li class="highlight-item">Evening boat ride on serene Venna Lake</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="mahabaleshwar"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-munnar">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://www.ekeralatourism.net/wp-content/uploads/2019/01/best-time-munnar.jpg" alt="Munnar"
+          class="modal-hero-img" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Kerala, India</span>
+          <h2 class="modal-title">Munnar</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Mountains</span>
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">Rolling emerald tea plantations, mist-covered valleys, and aromatic spice gardens
+            nestled high in the Western Ghats of God's Own Country.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Sep – May</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Serene & Refreshing</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Kolukkumalai Sunrise over tea estates</li>
+            <li class="highlight-item">Eravikulam National Park & Nilgiri Tahr</li>
+            <li class="highlight-item">Cardamom & spice plantation walks</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="munnar"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-mussoorie">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://www.holidify.com/images/bgImages/MUSSOORIE.jpg" alt="Mussoorie" class="modal-hero-img"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1586375300773-8384e3e4916f?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Uttarakhand, India</span>
+          <h2 class="modal-title">Mussoorie</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Mountains</span>
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Adventure</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The picturesque Queen of the Hills in the Garhwal Himalayas, famed for vintage
+            colonial architecture, Kempty Falls, Mall Road promenades, and stunning Doon Valley vistas.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Mar – Jun & Sep – Nov</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Alpine & Colonial</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Sunset viewpoint at George Everest Peak</li>
+            <li class="highlight-item">Landour Bakehouse & vintage Sisters Bazaar walk</li>
+            <li class="highlight-item">Gun Hill ropeway ride & Kempty Falls cascade</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="mussoorie"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-mysore">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://wallpapercave.com/wp/wp8551388.jpg" alt="Mysore" class="modal-hero-img"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1590766940554-634a7ed41450?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Karnataka, India</span>
+          <h2 class="modal-title">Mysore (Mysuru)</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The cultural capital of Karnataka and City of Palaces, famed for the grand
+            Indo-Saracenic Mysore Palace, Chamundi Hills, silk weaving, sandalwood, and melt-in-mouth Mysore Pak.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">1 – 2 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Regal & Cultural</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Sunday evening 100,000-bulb illumination of Mysore Palace</li>
+            <li class="highlight-item">Chamundeshwari Temple & panoramic Chamundi Hill views</li>
+            <li class="highlight-item">Devaraja Market spice walk & Guru Sweet Mart Mysore Pak</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="mysore"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-ooty">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=800&q=80" alt="Ooty"
+          class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Tamil Nadu, India</span>
+          <h2 class="modal-title">Ooty</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Mountains</span>
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Heritage</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">Queen of Hill Stations set in the blue Nilgiri Mountains, famed for heritage toy
+            train rides, botanical gardens, tea factories, and eucalyptus-scented breezes.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Jun</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Crisp & Nostalgic</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">UNESCO Nilgiri Mountain Toy Train journey</li>
+            <li class="highlight-item">Doddabetta Peak & Pykara Lake waterfalls</li>
+            <li class="highlight-item">Botanical Gardens & handmade chocolate shopping</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="ooty"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-pondicherry">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80"
+          alt="Pondicherry" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Puducherry, India</span>
+          <h2 class="modal-title">Pondicherry</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Beaches</span>
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">A charming coastal union territory blending mustard-yellow French colonial
+            villas, bougainvillea-lined streets, chic bakeries, and spiritual experimental township Auroville.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">French-Tamil Fusion</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Bicycle tour through White Town French Quarter</li>
+            <li class="highlight-item">Auroville Matrimandir inner meditation</li>
+            <li class="highlight-item">Croissants & artisan coffee at seaside cafes</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="pondicherry"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-pune">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://www.indiatravel.app/wp-content/uploads/2024/04/pune-historical-landmarks-1024x585.jpg"
+          alt="Pune" class="modal-hero-img" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Maharashtra, India</span>
+          <h2 class="modal-title">Pune</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The cultural capital of Maharashtra and the Oxford of the East, boasting Maratha
+            fortresses, grand palaces, tree-shaded cafes, and lush surrounding trekking peaks.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Jul – Feb</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Energetic & Historic</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Shaniwar Wada 18th-century Maratha fortress tour</li>
+            <li class="highlight-item">Sinhagad Fort trek with authentic Kanda Bhaji & Pitla Bhakri</li>
+            <li class="highlight-item">Aga Khan Palace & Koregaon Park cafe trail</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="pune"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-rishikesh">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=800&q=80"
+          alt="Rishikesh" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Uttarakhand, India</span>
+          <h2 class="modal-title">Rishikesh</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Adventure</span>
+          <span class="tag-pill"> Spiritual</span>
+          <span class="tag-pill"> Nature</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">Yoga Capital of the World along the emerald Ganga, famous for white-water
+            rafting, cliff jumping, Himalayan foothills, and the divine Parmarth Niketan Ganga Aarti.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Sep – May</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 4 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Spiritual & Thrilling</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">White-water rafting on Ganga rapids & cliff jumping</li>
+            <li class="highlight-item">Evening Parmarth Niketan & Triveni Ghat Ganga Aarti</li>
+            <li class="highlight-item">Beatles Ashram (Chaurasi Kutia) & Laxman Jhula cafes</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="rishikesh"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-udaipur">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1615836245337-f5b9b2303f10?auto=format&fit=crop&w=800&q=80"
+          alt="Udaipur" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Rajasthan, India</span>
+          <h2 class="modal-title">Udaipur</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Nature</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The romantic City of Lakes with gleaming marble palaces, sunset boat cruises on
+            Lake Pichola, rooftop lakefront dining, and the grand Mewar City Palace.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Romantic & Regal</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Lake Pichola boat cruise around Jag Mandir Island</li>
+            <li class="highlight-item">City Palace museum balconies & peacock courtyards</li>
+            <li class="highlight-item">Dharohar folk dance show at Bagore Ki Haveli</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="udaipur"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-varanasi">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://cdn.audleytravel.com/4767/3405/79/209236-the-ghats-varanasi.jpg" alt="Varanasi"
+          class="modal-hero-img" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Uttar Pradesh, India</span>
+          <h2 class="modal-title">Varanasi</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Spiritual</span>
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">One of the world's oldest continuously inhabited cities on the sacred Ganges,
+            celebrated for ancient ghats, evocative evening aartis, and rich Banarasi silk weaving.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 3 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Spiritual & Timeless</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Sunrise wooden boat ride along the Ganga ghats</li>
+            <li class="highlight-item">Grand Dashashwamedh Ghat evening Maha Aarti</li>
+            <li class="highlight-item">Old city alleyway food trail (Kachori Sabzi & Malaiyo)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="varanasi"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-kolkata">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=800&q=80"
+          alt="Kolkata" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">West Bengal, India</span>
+          <h2 class="modal-title">Kolkata</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Heritage</span>
+          <span class="tag-pill"> Food</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">The cultural City of Joy with grand British colonial landmarks like Victoria
+            Memorial, the iconic Howrah Bridge, vintage yellow taxis, tramways, and legendary Bengali sweets.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – Mar</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 4 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Intellectual & Vintage</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Victoria Memorial gardens & marble art galleries</li>
+            <li class="highlight-item">Iconic Howrah Bridge walk & Kumartuli clay idol lane</li>
+            <li class="highlight-item">Park Street culinary trail & authentic Rosogolla / Mishti Doi</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="kolkata"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-mumbai">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80"
+          alt="Mumbai" class="modal-hero-img">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Maharashtra, India</span>
+          <h2 class="modal-title">Mumbai</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Cities</span>
+          <span class="tag-pill"> Food</span>
+          <span class="tag-pill"> Heritage</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">India's dynamic maximum city featuring iconic colonial architecture, Marine Drive
+            sunset promenades, Bollywood glamour, and legendary street food culture.</p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Nov – Feb</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">2 – 4 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">High-Energy & Cultural</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Sunset stroll along Marine Drive Queen's Necklace</li>
+            <li class="highlight-item">Gateway of India & Colaba art heritage district</li>
+            <li class="highlight-item">Chowpatty street food & iconic Irani cafe breakfast</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="mumbai"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="modal-andaman-nicobar">
+    <a href="#" class="modal-overlay-dismiss" aria-label="Close modal"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close destination details"></a>
+      <div class="modal-image-container">
+        <img src="https://www.tripplannersindia.com/assets/blog/images/beachesinandaman/best_beaches_in_andaman_and_nicobar_islands.webp"
+          alt="Andaman & Nicobar" class="modal-hero-img"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=800&q=80';">
+        <div class="modal-image-gradient"></div>
+        <div class="modal-image-meta">
+          <span class="modal-state-badge">Andaman & Nicobar Islands</span>
+          <h2 class="modal-title">Andaman & Nicobar</h2>
+        </div>
+      </div>
+      <div class="modal-body-content">
+        <div class="modal-categories">
+          <span class="tag-pill"> Beaches</span>
+          <span class="tag-pill"> Adventure</span>
+          <span class="tag-pill"> Nature</span>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">About this Destination</h3>
+          <p class="modal-description">Pristine tropical paradise featuring crystal-clear turquoise waters, the
+            world-renowned white sands of Radhanagar Beach, vibrant coral reef scuba diving, and historic Cellular Jail.
+          </p>
+        </div>
+        <div class="modal-insights-grid">
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Best Time to Visit</span>
+              <span class="insight-value">Oct – May</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Suggested Duration</span>
+              <span class="insight-value">4 – 7 Days</span>
+            </div>
+          </div>
+          <div class="insight-box">
+            <span class="insight-icon"></span>
+            <div>
+              <span class="insight-label">Vibe & Style</span>
+              <span class="insight-value">Exotic & Tropical</span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-section">
+          <h3 class="modal-section-title">Top Experiences</h3>
+          <ul class="modal-highlights-list">
+            <li class="highlight-item">Sunset barefoot walk at Radhanagar Beach, Havelock</li>
+            <li class="highlight-item">Scuba diving & snorkeling among vibrant coral at Elephant Beach</li>
+            <li class="highlight-item">Cellular Jail Light & Sound memorial show in Port Blair</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn-secondary">Close</a>
+        <button type="button" class="btn-primary-cta modal-add-btn" data-target-id="andaman-nicobar"><span>+ Add to
+            Trip</span></button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      
+      const NEARBY_HUBS_BY_DESTINATION = {
+        "delhi": [
+          "Delhi (Indira Gandhi Int'l Airport - DEL), NCR",
+          "New Delhi Railway Station (NDLS), Delhi",
+          "Hazrat Nizamuddin Railway Station, Delhi",
+          "Old Delhi Railway Station (DLI), Delhi",
+          "Gurugram (Cyber City / Iffco Chowk), Haryana",
+          "Noida (Sector 18 / Expressway), Uttar Pradesh",
+          "Faridabad, Haryana",
+          "Ghaziabad Junction, Uttar Pradesh"
+        ],
+        "agra": [
+          "Agra Cantt Railway Station (AGC), Uttar Pradesh",
+          "Agra (Kheria Airport - AGR), Uttar Pradesh",
+          "Mathura Junction (MTJ), Uttar Pradesh",
+          "Delhi (IGI Airport - DEL), NCR",
+          "Gwalior Junction, Madhya Pradesh",
+          "Aligarh Junction, Uttar Pradesh",
+          "Jaipur, Rajasthan"
+        ],
+        "bangalore": [
+          "Bengaluru (Kempegowda Int'l Airport - BLR), Karnataka",
+          "KSR Bengaluru City Junction (SBC), Karnataka",
+          "Yesvantpur Junction (YPR), Karnataka",
+          "Bengaluru Cantt Railway Station, Karnataka",
+          "Hosur, Tamil Nadu",
+          "Mysuru (Mysore Junction), Karnataka",
+          "Tumakuru, Karnataka",
+          "Salem Junction, Tamil Nadu"
+        ],
+        "chandigarh": [
+          "Chandigarh (Shaheed Bhagat Singh Int'l Airport - IXC), Punjab/Haryana",
+          "Chandigarh Junction Railway Station (CDG), Punjab/Haryana",
+          "Ambala Cantt Junction (UMB), Haryana",
+          "Kalka Railway Station (KLK), Haryana",
+          "Mohali Transit Hub, Punjab",
+          "Panchkula, Haryana",
+          "Delhi (IGI Airport), NCR",
+          "Shimla, Himachal Pradesh"
+        ],
+        "coorg": [
+          "Mysuru (Mysore Junction - MYS), Karnataka",
+          "Mangalore (Mangaluru Int'l Airport - IXE), Karnataka",
+          "Kannur International Airport (CNN), Kerala",
+          "Bengaluru (Kempegowda Int'l Airport - BLR), Karnataka",
+          "Hassan Junction, Karnataka",
+          "Madikeri Bus Terminal, Coorg, Karnataka",
+          "Kozhikode (Calicut Int'l Airport), Kerala"
+        ],
+        "goa": [
+          "Goa (Dabolim Airport - GOI), South Goa",
+          "Goa (Manohar Mopa Int'l Airport - GOX), North Goa",
+          "Madgaon Junction Railway Station (MAO), Goa",
+          "Thivim Railway Station (THVM), North Goa",
+          "Karmali Railway Station (KRMI), Central Goa",
+          "Panaji Bus Terminal (KTC), Goa",
+          "Belagavi (Belgaum Airport - IXG), Karnataka",
+          "Hubli-Dharwad Junction (UBL), Karnataka",
+          "Mangalore (Mangaluru Airport/Station), Karnataka",
+          "Mumbai (CSMT / BOM Airport), Maharashtra",
+          "Pune Junction, Maharashtra"
+        ],
+        "jaipur": [
+          "Jaipur (Jaipur International Airport - JAI), Rajasthan",
+          "Jaipur Junction Railway Station (JP), Rajasthan",
+          "Gandhinagar Jaipur Railway Station, Rajasthan",
+          "Ajmer Junction (AII), Rajasthan",
+          "Pushkar, Rajasthan",
+          "Delhi (IGI Airport - DEL), NCR",
+          "Agra Cantt, Uttar Pradesh",
+          "Jodhpur, Rajasthan",
+          "Kota Junction, Rajasthan",
+          "Alwar Junction, Rajasthan"
+        ],
+        "jodhpur": [
+          "Jodhpur (Jodhpur Airport - JDH), Rajasthan",
+          "Jodhpur Junction Railway Station (JU), Rajasthan",
+          "Pali Marwar, Rajasthan",
+          "Jaipur International Airport (JAI), Rajasthan",
+          "Ajmer Junction, Rajasthan",
+          "Bikaner Junction, Rajasthan",
+          "Udaipur (Maharana Pratap Airport), Rajasthan",
+          "Ahmedabad (SVP Airport), Gujarat"
+        ],
+        "kerala": [
+          "Kochi (Cochin International Airport - COK), Kerala",
+          "Ernakulam Junction (ERS / South), Kerala",
+          "Ernakulam Town (ERN / North), Kerala",
+          "Alappuzha (Alleppey) Railway Station (ALLP), Kerala",
+          "Thiruvananthapuram (Trivandrum Int'l Airport - TRV), Kerala",
+          "Kottayam Railway Station (KTYM), Kerala",
+          "Kollam Junction (QLN), Kerala",
+          "Kozhikode (Calicut Int'l Airport - CCJ), Kerala",
+          "Coimbatore International Airport, Tamil Nadu"
+        ],
+        "mahabaleshwar": [
+          "Pune (Pune International Airport - PNQ), Maharashtra",
+          "Pune Railway Station (PUNE), Maharashtra",
+          "Mumbai (CSMT / CSMIA Airport - BOM), Maharashtra",
+          "Satara Railway Station (STR), Maharashtra",
+          "Wathar Railway Station, Maharashtra",
+          "Kolhapur (Chhatrapati Shahu Maharaj Terminal), Maharashtra"
+        ],
+        "munnar": [
+          "Kochi (Cochin International Airport - COK), Kerala",
+          "Aluva Railway Station (AWY), Kerala",
+          "Ernakulam Junction (ERS), Kerala",
+          "Coimbatore (Coimbatore Int'l Airport - CJB), Tamil Nadu",
+          "Madurai (Madurai Int'l Airport - IXM), Tamil Nadu",
+          "Kottayam Railway Station (KTYM), Kerala",
+          "Theni Transit Hub, Tamil Nadu",
+          "Bengaluru (Kempegowda Int'l Airport), Karnataka",
+          "Angamaly for Kalady (AFK), Kerala"
+        ],
+        "mussoorie": [
+          "Dehradun (Jolly Grant Airport - DED), Uttarakhand",
+          "Dehradun Railway Station (DDN), Uttarakhand",
+          "Haridwar Junction (HW), Uttarakhand",
+          "Rishikesh (Yog Nagari Rishikesh), Uttarakhand",
+          "Delhi (IGI Airport - DEL), NCR",
+          "Chandigarh (IXC Airport), Punjab/Haryana",
+          "Roorkee Junction, Uttarakhand"
+        ],
+        "mysore": [
+          "Mysuru (Mysore Junction - MYS), Karnataka",
+          "Mysore Airport (MYQ - Mandakalli), Karnataka",
+          "Bengaluru (Kempegowda Int'l Airport - BLR), Karnataka",
+          "Mandya, Karnataka",
+          "Hassan Junction, Karnataka",
+          "Coimbatore, Tamil Nadu",
+          "Kozhikode (Calicut Airport), Kerala"
+        ],
+        "ooty": [
+          "Coimbatore (Coimbatore Int'l Airport - CJB), Tamil Nadu",
+          "Coimbatore Junction (CBE), Tamil Nadu",
+          "Mettupalayam Railway Station (MTP - Toy Train Base), Tamil Nadu",
+          "Mysuru (Mysore Junction - MYS), Karnataka",
+          "Bengaluru (Kempegowda Int'l Airport), Karnataka",
+          "Kozhikode (Calicut Int'l Airport), Kerala",
+          "Tiruppur Junction, Tamil Nadu"
+        ],
+        "pondicherry": [
+          "Puducherry (Puducherry Airport - PNY), Puducherry",
+          "Puducherry Railway Station (PDY), Puducherry",
+          "Chennai (Chennai International Airport - MAA), Tamil Nadu",
+          "Chennai Central / Egmore Station, Tamil Nadu",
+          "Villupuram Junction (VM), Tamil Nadu",
+          "Cuddalore Port Junction, Tamil Nadu",
+          "Bengaluru (BLR Airport), Karnataka"
+        ],
+        "pune": [
+          "Pune (Pune International Airport - PNQ), Maharashtra",
+          "Pune Junction Railway Station (PUNE), Maharashtra",
+          "Shivajinagar Railway Station, Pune, Maharashtra",
+          "Mumbai (CSMT / BOM Airport), Maharashtra",
+          "Navi Mumbai, Maharashtra",
+          "Lonavala Station, Maharashtra",
+          "Satara, Maharashtra",
+          "Nashik Road Station, Maharashtra",
+          "Solapur Junction, Maharashtra"
+        ],
+        "rishikesh": [
+          "Dehradun (Jolly Grant Airport - DED), Uttarakhand",
+          "Yog Nagari Rishikesh Railway Station (YNRK), Uttarakhand",
+          "Rishikesh Railway Station (RKSH), Uttarakhand",
+          "Haridwar Junction (HW), Uttarakhand",
+          "Delhi (IGI Airport - DEL), NCR",
+          "Roorkee Junction, Uttarakhand",
+          "Chandigarh Airport, Punjab/Haryana",
+          "Meerut City, Uttar Pradesh"
+        ],
+        "udaipur": [
+          "Udaipur (Maharana Pratap Airport - UDR), Rajasthan",
+          "Udaipur City Railway Station (UDZ), Rajasthan",
+          "Ranapratapnagar Station, Udaipur, Rajasthan",
+          "Ahmedabad (Sardar Vallabhbhai Patel Int'l Airport - AMD), Gujarat",
+          "Jaipur International Airport (JAI), Rajasthan",
+          "Jodhpur Airport (JDH), Rajasthan",
+          "Mount Abu / Abu Road (ABR), Rajasthan",
+          "Chittorgarh Junction (COR), Rajasthan"
+        ],
+        "varanasi": [
+          "Varanasi (Lal Bahadur Shastri Int'l Airport - VNS), Uttar Pradesh",
+          "Varanasi Junction / Varanasi Cantt (BSB), Uttar Pradesh",
+          "Pt. Deen Dayal Upadhyaya Junction (DDU / Mughalsarai), Uttar Pradesh",
+          "Banaras Railway Station (BSBS / Manduadih), Uttar Pradesh",
+          "Prayagraj Junction (PRYJ / Allahabad), Uttar Pradesh",
+          "Lucknow (Chaudhary Charan Singh Airport), Uttar Pradesh",
+          "Patna (Jay Prakash Narayan Airport), Bihar",
+          "Delhi (IGI Airport), NCR",
+          "Kolkata (CCU Airport), West Bengal"
+        ],
+        "kolkata": [
+          "Kolkata (Netaji Subhash Chandra Bose Int'l Airport - CCU), West Bengal",
+          "Howrah Junction (HWH), West Bengal",
+          "Sealdah Railway Station (SDAH), West Bengal",
+          "Kolkata Railway Station (KOAA / Chitpur), West Bengal",
+          "Shalimar Railway Station (SHM), West Bengal",
+          "Kharagpur Junction (KGP), West Bengal",
+          "Bhubaneswar (BBI Airport), Odisha",
+          "Patna Junction, Bihar",
+          "Siliguri / NJP Junction, West Bengal"
+        ],
+        "mumbai": [
+          "Mumbai (Chhatrapati Shivaji Maharaj Int'l Airport - BOM), Maharashtra",
+          "Chhatrapati Shivaji Maharaj Terminus (CSMT), Mumbai, Maharashtra",
+          "Mumbai Central (MMCT), Maharashtra",
+          "Bandra Terminus (BDTS), Mumbai, Maharashtra",
+          "Lokmanya Tilak Terminus (LTT / Kurla), Mumbai, Maharashtra",
+          "Thane Junction, Maharashtra",
+          "Navi Mumbai, Maharashtra",
+          "Pune Junction, Maharashtra",
+          "Surat (ST), Gujarat",
+          "Nashik Road (NK), Maharashtra"
+        ],
+        "andaman-nicobar": [
+          "Port Blair (Veer Savarkar Int'l Airport - IXZ), Andaman",
+          "Haddo Wharf / Phoenix Bay Jetty (Port Blair Harbour), Andaman",
+          "Chennai (Chennai Int'l Airport - MAA), Tamil Nadu (Major Flight Gateway)",
+          "Kolkata (Netaji Subhash Airport - CCU), West Bengal (Major Flight Gateway)",
+          "Bengaluru (Kempegowda Int'l Airport - BLR), Karnataka (Direct Flight Gateway)",
+          "Visakhapatnam Port, Andhra Pradesh (Sea Port Gateway)"
+        ]
+      };
+
+      const ALL_INDIA_HUBS = [
+        "Delhi (Indira Gandhi Int'l Airport - DEL), NCR",
+        "Mumbai (CSMIA Airport / CSMT), Maharashtra",
+        "Bengaluru (Kempegowda Int'l Airport - BLR), Karnataka",
+        "Kolkata (Netaji Subhash Airport - CCU), West Bengal",
+        "Chennai (Chennai Int'l Airport - MAA), Tamil Nadu",
+        "Hyderabad (RGIA Airport), Telangana",
+        "Kochi (Cochin Int'l Airport - COK), Kerala",
+        "Pune Junction / Airport, Maharashtra",
+        "Ahmedabad (Sardar Vallabhbhai Patel Airport - AMD), Gujarat",
+        "Jaipur (Jaipur International Airport - JAI), Rajasthan",
+        "Chandigarh (IXC Airport), Punjab/Haryana",
+        "Lucknow (Chaudhary Charan Singh Airport - LKO), Uttar Pradesh",
+        "Goa (Dabolim / Mopa Airport), Goa",
+        "Guwahati (Lokpriya Gopinath Bordoloi Airport - GAU), Assam",
+        "Varanasi (LBS Airport - VNS), Uttar Pradesh",
+        "Amritsar (Sri Guru Ram Dass Jee Airport - ATQ), Punjab",
+        "Bhopal (Raja Bhoj Airport), Madhya Pradesh",
+        "Indore (Devi Ahilya Bai Holkar Airport - IDR), Madhya Pradesh",
+        "Nagpur (Dr. Babasaheb Ambedkar Airport - NAG), Maharashtra",
+        "Patna (Jay Prakash Narayan Airport - PAT), Bihar",
+        "Bhubaneswar (Biju Patnaik Airport - BBI), Odisha",
+        "Coimbatore (Coimbatore Airport - CJB), Tamil Nadu",
+        "Visakhapatnam (Visakhapatnam Airport - VTZ), Andhra Pradesh",
+        "Dehradun (Jolly Grant Airport - DED), Uttarakhand",
+        "Thiruvananthapuram (Trivandrum Airport - TRV), Kerala",
+        "Mysuru (Mysore Junction), Karnataka",
+        "Mangalore (Mangaluru Airport - IXE), Karnataka",
+        "Port Blair (Veer Savarkar Airport - IXZ), Andaman",
+        "Srinagar (Sheikh ul-Alam Airport - SXR), Jammu & Kashmir",
+        "Jammu Tawi Railway Station, Jammu & Kashmir",
+        "Shimla, Himachal Pradesh"
+      ];
+
+      const allCards = Array.from(document.querySelectorAll(".destination-card"));
+      const selectedListContainer = document.getElementById("selectedDestinationsList");
+      const destCountBadge = document.getElementById("destCountBadge");
+      const summaryDestCount = document.getElementById("summaryDestCount");
+      const liveSummaryPill = document.getElementById("stickySummaryHeadline");
+      const resultsCountBadge = document.getElementById("resultsCountBadge");
+      const searchInput = document.getElementById("destinationSearchInput");
+      const startLocationInput = document.getElementById("startLocationInput");
+      const displayStartCity = document.getElementById("displayStartCity");
+      const departureDateInput = document.getElementById("departureDateInput");
+      const returnDateInput = document.getElementById("returnDateInput");
+      const durationText = document.getElementById("durationText");
+      const summaryDaysCount = document.getElementById("summaryDaysCount");
+      const travellersInput = document.getElementById("travellersInput");
+      const summaryTravellerCount = document.getElementById("summaryTravellerCount");
+      const advisoryText = document.getElementById("advisoryText");
+      const resetBtn = document.getElementById("resetTripSelectionsBtn");
+      const resetTopBtn = document.getElementById("resetSelectionsTopBtn");
+      const continueBtn = document.getElementById("continueToPreferencesBtn");
+
+      let selectedIds = [];
+
+      // Pre-fill from URL params or localStorage
+      try {
+        const urlParams = new URLSearchParams(window.location.search);
+        const destsParam = urlParams.get("dests");
+        const startParam = urlParams.get("start");
+        const depParam = urlParams.get("dep");
+        const retParam = urlParams.get("ret");
+        const travParam = urlParams.get("travellers");
+
+        if (destsParam) {
+          selectedIds = destsParam.split(",").map(s => s.trim().toLowerCase()).filter(Boolean);
+        } else {
+          const stored = localStorage.getItem("desisafar_selected_destinations");
+          if (stored) {
+            const parsed = JSON.parse(stored);
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              selectedIds = parsed.map(s => String(s).trim().toLowerCase()).filter(Boolean);
+            }
+          }
+        }
+
+        const initialStart = startParam || localStorage.getItem("desisafar_start_city");
+        if (initialStart && startLocationInput) {
+          startLocationInput.value = initialStart;
+          if (displayStartCity) displayStartCity.textContent = initialStart;
+        }
+
+        const initialDep = depParam || localStorage.getItem("desisafar_departure_date");
+        if (initialDep && departureDateInput) {
+          departureDateInput.value = initialDep;
+        } else if (selectedIds.length > 0 && departureDateInput && !departureDateInput.value) {
+          const dt = new Date();
+          dt.setDate(dt.getDate() + 7);
+          departureDateInput.value = `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, '0')}-${String(dt.getDate()).padStart(2, '0')}`;
+        }
+
+        const initialRet = retParam || localStorage.getItem("desisafar_return_date");
+        if (initialRet && returnDateInput) {
+          returnDateInput.value = initialRet;
+        }
+
+        const initialTrav = travParam || localStorage.getItem("desisafar_travellers");
+        if (initialTrav && travellersInput) {
+          travellersInput.value = initialTrav;
+          if (summaryTravellerCount) summaryTravellerCount.textContent = initialTrav;
+        }
+      } catch (e) {
+        console.warn("Failed to load initial yatra preferences:", e);
+      }
+
+      if (startLocationInput && displayStartCity) {
+        startLocationInput.addEventListener("input", function () {
+          displayStartCity.textContent = this.value.trim() || "Flexible / Select Starting Point";
+          try {
+            localStorage.setItem("desisafar_start_city", this.value.trim());
+          } catch(e) {}
+        });
+      }
+
+      function updateStartingHubsDropdown() {
+        const datalist = document.getElementById("startingCitiesList");
+        const fieldHint = document.querySelector("#startLocationGroup .field-hint");
+        if (!datalist) return;
+
+        const curatedHubs = [];
+        const seen = new Set();
+        const selectedNames = [];
+
+        selectedIds.forEach(id => {
+          const card = document.querySelector(`.destination-card[data-id="${id}"]`);
+          if (card) {
+            const name = card.getAttribute("data-name") || id;
+            selectedNames.push(name);
+          }
+          const hubs = NEARBY_HUBS_BY_DESTINATION[id] || [];
+          hubs.forEach(h => {
+            if (!seen.has(h)) {
+              seen.add(h);
+              curatedHubs.push({ name: h, isNearby: true, forDest: id });
+            }
+          });
+        });
+
+        ALL_INDIA_HUBS.forEach(h => {
+          if (!seen.has(h)) {
+            seen.add(h);
+            curatedHubs.push({ name: h, isNearby: false });
+          }
+        });
+
+        datalist.innerHTML = curatedHubs.map(item => {
+          const label = item.isNearby ? " Nearby Transit Hub" : "Major Indian Hub";
+          return `<option value="${item.name}">${label}</option>`;
+        }).join("");
+
+        if (fieldHint) {
+          const nearbyCount = curatedHubs.filter(h => h.isNearby).length;
+          if (selectedNames.length > 0 && nearbyCount > 0) {
+            fieldHint.innerHTML = ` <strong>${nearbyCount} suggested transit hubs</strong> near <em>${selectedNames.join(", ")}</em> prioritized in dropdown.`;
+          } else {
+            fieldHint.textContent = "Select destinations to see suggested nearby airports & rail hubs, or type any city.";
+          }
+        }
+      }
+
+      function updateDuration() {
+        if (!durationText) return;
+        const depVal = departureDateInput ? departureDateInput.value : "";
+        const retVal = returnDateInput ? returnDateInput.value : "";
+
+        let diffDays = 0;
+        let diffNights = 0;
+
+        if (depVal && retVal) {
+          const d1 = new Date(depVal);
+          const d2 = new Date(retVal);
+          if (!isNaN(d1) && !isNaN(d2) && d2 >= d1) {
+            diffDays = Math.max(1, Math.round((d2 - d1) / (1000 * 60 * 60 * 24)));
+            diffNights = Math.max(0, diffDays - 1);
+            durationText.textContent = `${diffDays} days · ${diffNights} nights (custom dates)`;
+            if (summaryDaysCount) summaryDaysCount.textContent = diffDays;
+            updateLiveSummary();
+            return;
+          }
+        }
+
+        if (selectedIds.length > 0) {
+          let suggestedSum = 0;
+          selectedIds.forEach(id => {
+            const card = document.querySelector(`.destination-card[data-id="${id}"]`);
+            if (card) {
+              const durationStr = card.getAttribute("data-duration") || "3 Days";
+              const match = durationStr.match(/(\d+)/);
+              const days = match ? parseInt(match[1], 10) : 3;
+              suggestedSum += days;
+            }
+          });
+          diffDays = Math.max(2, suggestedSum);
+          diffNights = diffDays - 1;
+          durationText.textContent = `~${diffDays} days · ${diffNights} nights (calculated from places)`;
+          if (summaryDaysCount) summaryDaysCount.textContent = diffDays;
+        } else {
+          durationText.textContent = "Dates flexible · Pick places to compute days";
+          if (summaryDaysCount) summaryDaysCount.textContent = "0";
+        }
+        updateLiveSummary();
+      }
+
+      if (departureDateInput) departureDateInput.addEventListener("change", updateDuration);
+      if (returnDateInput) returnDateInput.addEventListener("change", updateDuration);
+
+      if (travellersInput) {
+        travellersInput.addEventListener("input", function () {
+          const val = Math.max(1, parseInt(this.value, 10) || 1);
+          if (summaryTravellerCount) summaryTravellerCount.textContent = val;
+          updateLiveSummary();
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener("input", function () {
+          const query = this.value.toLowerCase().trim();
+          let visibleCount = 0;
+
+          allCards.forEach(card => {
+            const name = (card.getAttribute("data-name") || "").toLowerCase();
+            const state = (card.getAttribute("data-state") || "").toLowerCase();
+            const desc = card.querySelector(".card-desc") ? card.querySelector(".card-desc").textContent.toLowerCase() : "";
+            const cat = (card.getAttribute("data-category") || "").toLowerCase();
+
+            if (!query || name.includes(query) || state.includes(query) || desc.includes(query) || cat.includes(query)) {
+              card.style.display = "";
+              visibleCount++;
+            } else {
+              card.style.display = "none";
+            }
+          });
+
+          if (resultsCountBadge) {
+            resultsCountBadge.textContent = query
+              ? `${visibleCount} destinations found`
+              : `22 curated destinations`;
+          }
+        });
+      }
+
+      const categoryRadios = document.querySelectorAll('input[name="categoryFilter"]');
+      categoryRadios.forEach(radio => {
+        radio.addEventListener("change", function () {
+          const filterId = this.id.replace("filter-", "");
+          let visibleCount = 0;
+
+          allCards.forEach(card => {
+            const categories = (card.getAttribute("data-category") || "").split(" ");
+            if (filterId === "all" || categories.includes(filterId)) {
+              card.style.display = "";
+              visibleCount++;
+            } else {
+              card.style.display = "none";
+            }
+          });
+
+          if (resultsCountBadge) {
+            resultsCountBadge.textContent = filterId === "all"
+              ? `22 curated destinations`
+              : `${visibleCount} destinations in ${filterId}`;
+          }
+        });
+      });
+
+      function renderSelectedDestinations() {
+        allCards.forEach(card => {
+          const id = card.getAttribute("data-id");
+          const addBtn = card.querySelector(".card-btn-add");
+          if (selectedIds.includes(id)) {
+            card.classList.add("is-selected");
+            if (addBtn) {
+              addBtn.classList.add("is-added");
+              addBtn.innerHTML = '<span class="btn-check"></span><span>Added</span>';
+              addBtn.setAttribute("aria-label", `${id} is in trip`);
+            }
+          } else {
+            card.classList.remove("is-selected");
+            if (addBtn) {
+              addBtn.classList.remove("is-added");
+              addBtn.innerHTML = '<span class="btn-icon">+</span><span>Add</span>';
+              addBtn.setAttribute("aria-label", `Add ${id} to trip`);
+            }
+          }
+        });
+
+        document.querySelectorAll(".modal-add-btn").forEach(btn => {
+          const targetId = btn.getAttribute("data-target-id");
+          if (selectedIds.includes(targetId)) {
+            btn.classList.add("is-added");
+            btn.innerHTML = '<span> In Your Trip</span>';
+          } else {
+            btn.classList.remove("is-added");
+            btn.innerHTML = '<span>+ Add to Trip</span>';
+          }
+        });
+
+        const count = selectedIds.length;
+        if (destCountBadge) destCountBadge.textContent = `${count} / 5 Selected`;
+        if (summaryDestCount) summaryDestCount.textContent = count;
+
+        if (selectedListContainer) {
+          if (count === 0) {
+            selectedListContainer.innerHTML = `
+              <div class="empty-selection-placeholder" style="padding: 24px 16px; text-align: center; color: var(--text-muted); background: var(--surface-subtle); border-radius: var(--radius-md); border: 1.5px dashed var(--border-subtle);">
+                <span style="font-size: 1.5rem; display: block; margin-bottom: 6px;"></span>
+                <strong style="font-size: 0.875rem; color: var(--navy-800); display: block;">No destinations selected</strong>
+                <span style="font-size: 0.8125rem;">Click '+ Add' on any destination card to build your custom itinerary.</span>
+              </div>
+            `;
+          } else {
+            selectedListContainer.innerHTML = selectedIds.map((id, index) => {
+              const card = document.querySelector(`.destination-card[data-id="${id}"]`);
+              if (!card) return "";
+              const name = card.getAttribute("data-name") || id;
+              const state = card.getAttribute("data-state") || "";
+              const duration = card.getAttribute("data-duration") || "2–3 Days";
+              const img = card.getAttribute("data-img") || "";
+
+              return `
+                <div class="selected-dest-item" data-dest-id="${id}">
+                  <div class="dest-item-drag-handle" title="Route order">
+                    <span class="order-seq-num">${index + 1}</span>
+                  </div>
+                  <img src="${img}" alt="${name}" class="dest-item-thumb">
+                  <div class="dest-item-info">
+                    <div class="dest-item-title-row">
+                      <h4 class="dest-item-name">${name}</h4>
+                      <span class="dest-item-stay">${duration}</span>
+                    </div>
+                    <span class="dest-item-state">${state}</span>
+                  </div>
+                  <button type="button" class="dest-item-remove-btn" data-remove-id="${id}" title="Remove from route" style="border:none;background:transparent;cursor:pointer;color:var(--text-light);padding:4px;font-size:1.125rem;line-height:1;margin-left:4px;transition:color 0.2s;"></button>
+                  <a href="#modal-${id}" class="dest-item-info-btn" title="View details">ℹ</a>
+                </div>
+              `;
+            }).join("");
+
+            selectedListContainer.querySelectorAll(".dest-item-remove-btn").forEach(btn => {
+              btn.addEventListener("click", function (e) {
+                e.stopPropagation();
+                const removeId = this.getAttribute("data-remove-id");
+                toggleDestination(removeId);
+              });
+            });
+          }
+        }
+
+        if (advisoryText) {
+          if (count === 0) {
+            advisoryText.innerHTML = `<strong>Optimal Route Pace:</strong> Pick at least 1 destination to customize your preferences.`;
+          } else if (count === 1) {
+            advisoryText.innerHTML = `<strong>Quick Getaway:</strong> 1 destination allows in-depth exploration over ${summaryDaysCount ? summaryDaysCount.textContent : '3-4'} days.`;
+          } else if (count <= 3) {
+            advisoryText.innerHTML = `<strong>Optimal Route Pace:</strong> ${count} destinations is ideal for a ${summaryDaysCount ? summaryDaysCount.textContent : '6-7'}-day journey with comfortable scenic transit.`;
+          } else {
+            advisoryText.innerHTML = `<strong>Grand Expedition:</strong> ${count} destinations selected! We'll optimize high-speed rail and flights for a seamless route.`;
+          }
+        }
+
+        updateStartingHubsDropdown();
+        updateDuration();
+        updateLiveSummary();
+
+        const navStepItem2 = document.getElementById("navStepItem2");
+        const navStep2Link = document.getElementById("navStep2Link");
+        if (navStepItem2 && navStep2Link) {
+          const isReady = selectedIds.length > 0 && departureDateInput && departureDateInput.value && departureDateInput.value.trim();
+          if (isReady) {
+            navStepItem2.classList.remove("step-disabled");
+            navStep2Link.classList.remove("step-link-disabled");
+            navStep2Link.removeAttribute("aria-disabled");
+          } else {
+            navStepItem2.classList.add("step-disabled");
+            navStep2Link.classList.add("step-link-disabled");
+            navStep2Link.setAttribute("aria-disabled", "true");
+          }
+        }
+      }
+
+      function updateLiveSummary() {
+        if (!liveSummaryPill) return;
+        const count = selectedIds.length;
+        const days = summaryDaysCount ? summaryDaysCount.textContent : "0";
+        const travellers = travellersInput ? travellersInput.value : "4";
+        if (count === 0) {
+          liveSummaryPill.textContent = `0 destinations · ${travellers} travellers`;
+        } else {
+          liveSummaryPill.textContent = `${count} destination${count === 1 ? '' : 's'} · ${days} days · ${travellers} travellers`;
+        }
+      }
+
+      function toggleDestination(id) {
+        const index = selectedIds.indexOf(id);
+        if (index > -1) {
+          selectedIds.splice(index, 1);
+        } else {
+          if (selectedIds.length >= 5) {
+            alert("You can select up to 5 destinations for a single custom journey. Please remove one destination to add another.");
+            return;
+          }
+          selectedIds.push(id);
+        }
+        renderSelectedDestinations();
+      }
+
+      allCards.forEach(card => {
+        const id = card.getAttribute("data-id");
+        const addBtn = card.querySelector(".card-btn-add");
+        if (addBtn) {
+          addBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            toggleDestination(id);
+          });
+        }
+      });
+
+      document.querySelectorAll(".modal-add-btn").forEach(btn => {
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute("data-target-id");
+          if (targetId) {
+            toggleDestination(targetId);
+          }
+        });
+      });
+
+      function syncTripStateToStorage() {
+        try {
+          localStorage.setItem("desisafar_selected_destinations", JSON.stringify(selectedIds));
+          localStorage.setItem("desisafar_start_city", startLocationInput ? startLocationInput.value : "");
+          localStorage.setItem("desisafar_departure_date", departureDateInput ? departureDateInput.value : "");
+          localStorage.setItem("desisafar_return_date", returnDateInput ? returnDateInput.value : "");
+          const travCount = travellersInput ? travellersInput.value : "2";
+          localStorage.setItem("desisafar_travellers", travCount);
+
+          const daysCount = summaryDaysCount ? parseInt(summaryDaysCount.textContent, 10) : 5;
+          localStorage.setItem("desisafar_trip_details", JSON.stringify({
+            start_location: startLocationInput ? startLocationInput.value : "",
+            departure_date: departureDateInput ? departureDateInput.value : "",
+            return_date: returnDateInput ? returnDateInput.value : "",
+            travellers: parseInt(travCount, 10) || 2,
+            total_days: isNaN(daysCount) || daysCount < 1 ? 5 : daysCount,
+            selected_destinations: selectedIds
+          }));
+        } catch (err) {
+          console.warn("Storage sync error:", err);
+        }
+      }
+
+      function resetSelections(e) {
+        if (e) e.preventDefault();
+        selectedIds = [];
+        if (searchInput) searchInput.value = "";
+        if (startLocationInput) startLocationInput.value = "";
+        if (displayStartCity) displayStartCity.textContent = "Flexible / Select Starting Point";
+        if (departureDateInput) departureDateInput.value = "";
+        if (returnDateInput) returnDateInput.value = "";
+        const allRadio = document.getElementById("filter-all");
+        if (allRadio) allRadio.checked = true;
+        allCards.forEach(card => card.style.display = "");
+        if (resultsCountBadge) resultsCountBadge.textContent = "22 curated destinations";
+        try {
+          localStorage.removeItem("desisafar_selected_destinations");
+          localStorage.removeItem("desisafar_start_city");
+          localStorage.removeItem("desisafar_departure_date");
+          localStorage.removeItem("desisafar_return_date");
+          localStorage.removeItem("desisafar_travellers");
+          localStorage.removeItem("desisafar_trip_details");
+        } catch (err) { }
+        renderSelectedDestinations();
+      }
+
+      if (resetBtn) resetBtn.addEventListener("click", resetSelections);
+      if (resetTopBtn) resetTopBtn.addEventListener("click", resetSelections);
+
+      if (departureDateInput) {
+        departureDateInput.addEventListener("input", function() {
+          syncTripStateToStorage();
+          renderSelectedDestinations();
+        });
+        departureDateInput.addEventListener("change", function() {
+          syncTripStateToStorage();
+          renderSelectedDestinations();
+        });
+      }
+
+      if (returnDateInput) {
+        returnDateInput.addEventListener("change", function() {
+          syncTripStateToStorage();
+          renderSelectedDestinations();
+        });
+      }
+
+      const navStep2Link = document.getElementById("navStep2Link");
+      if (navStep2Link) {
+        navStep2Link.addEventListener("click", function (e) {
+          if (selectedIds.length === 0) {
+            e.preventDefault();
+            alert("Please select at least 1 destination before proceeding to preferences.");
+            return;
+          }
+          if (!departureDateInput || !departureDateInput.value || !departureDateInput.value.trim()) {
+            e.preventDefault();
+            alert("Please select a trip start date before proceeding to preferences.");
+            if (departureDateInput) departureDateInput.focus();
+            return;
+          }
+          syncTripStateToStorage();
+        });
+      }
+
+      const navStep3Link = document.getElementById("navStep3Link");
+      if (navStep3Link) {
+        navStep3Link.addEventListener("click", function (e) {
+          if (selectedIds.length === 0 || !departureDateInput || !departureDateInput.value || !departureDateInput.value.trim()) {
+            e.preventDefault();
+            alert("Please select destinations and a trip start date first.");
+          } else {
+            syncTripStateToStorage();
+          }
+        });
+      }
+
+      const navStep4Link = document.getElementById("navStep4Link");
+      if (navStep4Link) {
+        navStep4Link.addEventListener("click", function (e) {
+          if (selectedIds.length === 0 || !departureDateInput || !departureDateInput.value || !departureDateInput.value.trim()) {
+            e.preventDefault();
+            alert("Please select destinations and a trip start date first.");
+          } else {
+            syncTripStateToStorage();
+          }
+        });
+      }
+
+      if (continueBtn) {
+        continueBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          if (selectedIds.length === 0) {
+            alert("Please select at least 1 destination before continuing.");
+            return;
+          }
+          if (!departureDateInput || !departureDateInput.value || !departureDateInput.value.trim()) {
+            alert("Please select a trip start date before continuing.");
+            if (departureDateInput) departureDateInput.focus();
+            return;
+          }
+          syncTripStateToStorage();
+          window.location.href = "../../../preference/preference.html";
+        });
+      }
+
+      renderSelectedDestinations();
+    })();
+  </script>
+</body>
+
+</html>

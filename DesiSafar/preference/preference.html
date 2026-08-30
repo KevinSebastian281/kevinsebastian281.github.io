@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DesiSafar — Trip Preferences & Travel Style</title>
+  <meta name="description" content="Personalize your Indian journey with DesiSafar. Choose your travel vibe, budget, accommodation, and food preferences.">
+
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="navbar.css">
+
+  <link rel="stylesheet" href="preference.css">
+</head>
+<body>
+
+  <header class="app-header" id="appHeader">
+    <div class="header-container">
+      <div class="brand-wrapper">
+        <a href="../page 1/index.html" class="brand-link" aria-label="DesiSafar Home">
+          <img src="logo.png" alt="DesiSafar Logo" class="brand-logo" id="brandLogo">
+        </a>
+        <a href="../destinations_page/assets/destinations/destinations.html" class="back-link" aria-label="Return to destination selection">
+          <svg class="icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path fill-rule="evenodd" d="M17 10a.75.75 0 01-.75.75H5.612l4.158 3.96a.75.75 0 11-1.04 1.08l-5.5-5.25a.75.75 0 010-1.08l5.5-5.25a.75.75 0 111.04 1.08L5.612 9.25H16.25A.75.75 0 0117 10z" clip-rule="evenodd" />
+          </svg>
+          <span>Back</span>
+        </a>
+      </div>
+
+      <nav class="trip-progress-nav" aria-label="Trip Planning Stages">
+        <ol class="progress-steps">
+          <li class="step-item step-done">
+            <a href="../destinations_page/assets/destinations/destinations.html" class="step-link">
+              <span class="step-num">01</span>
+              <span class="step-label">DESTINATIONS</span>
+            </a>
+          </li>
+          <li class="step-item step-active" aria-current="step">
+            <a href="preference.html" class="step-link">
+              <span class="step-num">02</span>
+              <span class="step-label">PREFERENCES</span>
+            </a>
+          </li>
+          <li class="step-item step-upcoming">
+            <a href="../page 4/index4.html" class="step-link">
+              <span class="step-num">03</span>
+              <span class="step-label">ITINERARY</span>
+            </a>
+          </li>
+          <li class="step-item step-upcoming">
+            <a href="../budget/budget.html" class="step-link">
+              <span class="step-num">04</span>
+              <span class="step-label">BUDGET</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-layout" id="mainContent">
+
+    <div class="trip-context-banner" role="region" aria-label="Current Trip Route">
+      <div class="trip-context-left">
+        <span class="context-tag-badge">Selected Route</span>
+        <span class="context-route-title">
+          <span>Goa</span>
+          <span class="context-dot-divider">+</span>
+          <span>Gokarna</span>
+        </span>
+        <div class="context-meta-group">
+          <span> 12–17 October 2026 (6 Days)</span>
+          <span class="context-dot-divider">•</span>
+          <span> 4 Travellers</span>
+        </div>
+      </div>
+      <a href="../destinations_page/assets/destinations/destinations.html" class="context-edit-link">
+        <span>Edit destinations</span>
+        <span></span>
+      </a>
+    </div>
+
+    <section class="hero-section">
+      <h1 class="hero-heading">What kind of trip are you imagining?</h1>
+      <p class="hero-subtitle">Tell us how you like to travel and we'll shape the journey around you.</p>
+    </section>
+
+    <div class="preferences-workspace-grid">
+
+      <form class="preferences-form-column" action="../page 4/index4.html" method="GET">
+
+        <section class="pref-section" id="sectionTravelStyle">
+          <div class="section-header">
+            <h2 class="section-title">
+              <span></span>
+              <span>What's your travel vibe?</span>
+            </h2>
+            <p class="section-subtitle">Pick up to 3 vibes that best define your ideal vacation style.</p>
+          </div>
+
+          <div class="cards-grid-4">
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="adventure" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Adventure</h3>
+                <p class="pref-card-desc">Trekking, outdoor experiences and excitement.</p>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="relaxed" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Relaxed</h3>
+                <p class="pref-card-desc">Slow mornings, scenic places and downtime.</p>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="romantic" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Romantic</h3>
+                <p class="pref-card-desc">Sunsets, cafés and intimate experiences.</p>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="family" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon">‍‍‍</span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Family</h3>
+                <p class="pref-card-desc">Comfortable and family-friendly experiences.</p>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="culture" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Culture</h3>
+                <p class="pref-card-desc">History, heritage and local traditions.</p>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="nightlife" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Nightlife</h3>
+                <p class="pref-card-desc">Entertainment, evenings and social experiences.</p>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="foodie" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Foodie</h3>
+                <p class="pref-card-desc">Local cuisine, markets and cafés.</p>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="checkbox" name="vibe" value="explorer" class="sr-only-input">
+              <div class="pref-card">
+                <div class="card-top-row">
+                  <span class="pref-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Explorer</h3>
+                <p class="pref-card-desc">Hidden gems, photography and discovery.</p>
+              </div>
+            </label>
+          </div>
+        </section>
+
+        <section class="pref-section" id="sectionInterests">
+          <div class="section-header">
+            <h2 class="section-title">
+              <span></span>
+              <span>What do you want to experience?</span>
+            </h2>
+            <p class="section-subtitle">Select the activities and sights you look forward to most.</p>
+          </div>
+
+          <div class="chips-wrap">
+            <label class="chip-label">
+
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="mountains" class="sr-only-input">
+              <span class="pref-chip"> Mountains</span>
+            </label>
+            <label class="chip-label">
+
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="history" class="sr-only-input">
+              <span class="pref-chip"> History</span>
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="shopping" class="sr-only-input">
+              <span class="pref-chip"> Shopping</span>
+            </label>
+            <label class="chip-label">
+
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="nightlife" class="sr-only-input">
+              <span class="pref-chip"> Nightlife</span>
+            </label>
+            <label class="chip-label">
+
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="art" class="sr-only-input">
+              <span class="pref-chip"> Art</span>
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="wellness" class="sr-only-input">
+              <span class="pref-chip"> Wellness</span>
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="wildlife" class="sr-only-input">
+              <span class="pref-chip"> Wildlife</span>
+            </label>
+            <label class="chip-label">
+              <input type="checkbox" name="interest" value="culture" class="sr-only-input">
+              <span class="pref-chip"> Local Culture</span>
+            </label>
+          </div>
+        </section>
+
+        <section class="pref-section" id="sectionBudget">
+          <div class="section-header">
+            <h2 class="section-title">
+              <span></span>
+              <span>What kind of trip fits your budget?</span>
+            </h2>
+            <p class="section-subtitle">Select a general spending tier for stays, dining, and transit.</p>
+          </div>
+
+          <div class="budget-cards-grid">
+            <label class="custom-card-label">
+              <input type="radio" name="budget" value="budget" class="sr-only-input">
+              <div class="pref-card budget-card">
+                <div class="card-top-row">
+                  <span class="pref-icon budget-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Budget-Friendly</h3>
+                <p class="pref-card-desc">Focus on value and affordable choices.</p>
+                <div class="budget-card-price-tag" style="margin-top: 12px; padding: 8px 10px; background: #fff8f5; border: 1px solid #ffd8c7; border-radius: 8px; width: 100%; text-align: left; box-sizing: border-box;">
+                  <span class="budget-price-range" id="price-range-budget" style="display: block; font-size: 0.8125rem; font-weight: 800; color: #ff5a1f; letter-spacing: -0.01em;">
+                    ~ ₹18,400 – ₹24,100
+                  </span>
+                  <span class="budget-price-person" id="price-person-budget" style="display: block; font-size: 0.6875rem; color: #475569; font-weight: 600; margin-top: 2px;">
+                    ₹4,600 / person
+                  </span>
+                </div>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="radio" name="budget" value="standard" class="sr-only-input" checked>
+              <div class="pref-card budget-card">
+                <div class="card-top-row">
+                  <span class="pref-icon budget-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Standard</h3>
+                <p class="pref-card-desc">A balanced travel experience.</p>
+                <div class="budget-card-price-tag" style="margin-top: 12px; padding: 8px 10px; background: #fff8f5; border: 1px solid #ffd8c7; border-radius: 8px; width: 100%; text-align: left; box-sizing: border-box;">
+                  <span class="budget-price-range" id="price-range-standard" style="display: block; font-size: 0.8125rem; font-weight: 800; color: #ff5a1f; letter-spacing: -0.01em;">
+                    ~ ₹24,600 – ₹32,200
+                  </span>
+                  <span class="budget-price-person" id="price-person-standard" style="display: block; font-size: 0.6875rem; color: #475569; font-weight: 600; margin-top: 2px;">
+                    ₹6,150 / person
+                  </span>
+                </div>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="radio" name="budget" value="premium" class="sr-only-input">
+              <div class="pref-card budget-card">
+                <div class="card-top-row">
+                  <span class="pref-icon budget-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Premium</h3>
+                <p class="pref-card-desc">More comfort and flexibility.</p>
+                <div class="budget-card-price-tag" style="margin-top: 12px; padding: 8px 10px; background: #fff8f5; border: 1px solid #ffd8c7; border-radius: 8px; width: 100%; text-align: left; box-sizing: border-box;">
+                  <span class="budget-price-range" id="price-range-premium" style="display: block; font-size: 0.8125rem; font-weight: 800; color: #ff5a1f; letter-spacing: -0.01em;">
+                    ~ ₹33,200 – ₹43,400
+                  </span>
+                  <span class="budget-price-person" id="price-person-premium" style="display: block; font-size: 0.6875rem; color: #475569; font-weight: 600; margin-top: 2px;">
+                    ₹8,300 / person
+                  </span>
+                </div>
+              </div>
+            </label>
+
+            <label class="custom-card-label">
+              <input type="radio" name="budget" value="luxury" class="sr-only-input">
+              <div class="pref-card budget-card">
+                <div class="card-top-row">
+                  <span class="pref-icon budget-icon"></span>
+                  <span class="check-indicator" aria-hidden="true"></span>
+                </div>
+                <h3 class="pref-card-title">Luxury</h3>
+                <p class="pref-card-desc">Premium stays and experiences.</p>
+                <div class="budget-card-price-tag" style="margin-top: 12px; padding: 8px 10px; background: #fff8f5; border: 1px solid #ffd8c7; border-radius: 8px; width: 100%; text-align: left; box-sizing: border-box;">
+                  <span class="budget-price-range" id="price-range-luxury" style="display: block; font-size: 0.8125rem; font-weight: 800; color: #ff5a1f; letter-spacing: -0.01em;">
+                    ~ ₹51,600 – ₹67,500
+                  </span>
+                  <span class="budget-price-person" id="price-person-luxury" style="display: block; font-size: 0.6875rem; color: #475569; font-weight: 600; margin-top: 2px;">
+                    ₹12,900 / person
+                  </span>
+                </div>
+              </div>
+            </label>
+          </div>
+        </section>
+
+        <section class="pref-section" id="sectionAccommodation">
+          <div class="section-header">
+            <h2 class="section-title">
+              <span></span>
+              <span>Where would you like to stay?</span>
+            </h2>
+            <p class="section-subtitle">Choose your preferred lodging category.</p>
+          </div>
+
+          <div class="pill-options-row">
+            <label class="option-pill-label">
+              <input type="radio" name="stay" value="hostel" class="sr-only-input">
+              <div class="pref-option-pill">
+                <span></span>
+                <span>Hostel</span>
+              </div>
+            </label>
+            <label class="option-pill-label">
+              <input type="radio" name="stay" value="budget_hotel" class="sr-only-input">
+              <div class="pref-option-pill">
+                <span></span>
+                <span>Budget Hotel</span>
+              </div>
+            </label>
+            <label class="option-pill-label">
+              <input type="radio" name="stay" value="3_star" class="sr-only-input" checked>
+              <div class="pref-option-pill">
+                <span></span>
+                <span>3-Star</span>
+              </div>
+            </label>
+            <label class="option-pill-label">
+              <input type="radio" name="stay" value="4_star" class="sr-only-input">
+              <div class="pref-option-pill">
+                <span></span>
+                <span>4-Star</span>
+              </div>
+            </label>
+            <label class="option-pill-label">
+              <input type="radio" name="stay" value="5_star" class="sr-only-input">
+              <div class="pref-option-pill">
+                <span></span>
+                <span>5-Star</span>
+              </div>
+            </label>
+          </div>
+        </section>
+
+        <section class="pref-section" id="sectionFood">
+          <div class="section-header">
+            <h2 class="section-title">
+              <span></span>
+              <span>Any food preferences?</span>
+            </h2>
+            <p class="section-subtitle">We will customize restaurant and street food recommendations accordingly.</p>
+          </div>
+
+          <div class="pill-options-row">
+            <label class="option-pill-label">
+              <input type="radio" name="diet" value="no_preference" class="sr-only-input" checked>
+              <div class="pref-option-pill">
+                <span></span>
+                <span>No Preference</span>
+              </div>
+            </label>
+            <label class="option-pill-label">
+              <input type="radio" name="diet" value="vegetarian" class="sr-only-input">
+              <div class="pref-option-pill">
+                <span></span>
+                <span>Vegetarian</span>
+              </div>
+            </label>
+            <label class="option-pill-label">
+              <input type="radio" name="diet" value="non_vegetarian" class="sr-only-input">
+              <div class="pref-option-pill">
+                <span></span>
+                <span>Non-Vegetarian</span>
+              </div>
+            </label>
+            <label class="option-pill-label">
+              <input type="radio" name="diet" value="vegan" class="sr-only-input">
+              <div class="pref-option-pill">
+                <span></span>
+                <span>Vegan</span>
+              </div>
+            </label>
+          </div>
+
+        </section>
+
+        <div class="bottom-actions-bar">
+          <a href="../destinations_page/assets/destinations/destinations.html" class="back-link">
+            <span>← Back to Destinations</span>
+          </a>
+          <a href="../page 4/index4.html" class="btn-generate-cta">
+            <span>Generate My Itinerary </span>
+          </a>
+        </div>
+
+      </form>
+
+      <aside class="summary-column" aria-label="Your Journey Summary">
+        <div class="sticky-summary-card">
+          
+          <div class="summary-header">
+            <h2 class="summary-title">Your Trip</h2>
+            <span class="summary-badge">Step 2 of 4</span>
+          </div>
+
+          <div class="summary-destinations-block">
+            <h3 class="summary-route-name" id="summaryRouteName">Goa + Gokarna</h3>
+            <div class="summary-details-list">
+              <div class="summary-detail-row">
+                <span class="detail-label">Dates</span>
+                <span class="detail-val" id="summaryDates">12–17 Oct (6 Days)</span>
+              </div>
+              <div class="summary-detail-row">
+                <span class="detail-label">Travellers</span>
+                <span class="detail-val" id="summaryTravellers">4 Travellers</span>
+              </div>
+              <div class="summary-detail-row">
+                <span class="detail-label">Route Origin</span>
+                <span class="detail-val" id="summaryOrigin">Flexible / Custom</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="preferences-snapshot-block">
+            <div class="snapshot-heading">Preference Snapshot</div>
+            <div class="snapshot-items-list">
+              <div class="snapshot-row">
+                <span class="snapshot-prop">Vibe</span>
+                <span class="snapshot-tag" id="snapshotVibe">None Selected</span>
+              </div>
+              <div class="snapshot-row">
+                <span class="snapshot-prop">Budget</span>
+                <span class="snapshot-tag" id="snapshotBudget">Standard</span>
+              </div>
+              <div class="snapshot-row">
+                <span class="snapshot-prop">Stay</span>
+                <span class="snapshot-tag" id="snapshotStay">3-Star</span>
+              </div>
+              <div class="snapshot-row">
+                <span class="snapshot-prop">Diet</span>
+                <span class="snapshot-tag" id="snapshotDiet">No Preference</span>
+              </div>
+              <div class="snapshot-row" style="background: rgba(255, 90, 31, 0.08); padding: 8px 10px; border-radius: var(--radius-md); margin-top: 4px;">
+                <span class="snapshot-prop" style="font-weight: 700; color: var(--navy-900);">Est. Trip Cost</span>
+                <span class="snapshot-tag" id="snapshotCost" style="font-weight: 800; color: #ff5a1f; background: #fff; border: 1px solid #ffd8c7;">
+                  ₹28,400 (₹7,100/p)
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <a href="../page 4/index4.html" class="btn-generate-cta">
+            <span>Generate Itinerary </span>
+          </a>
+
+          <a href="../destinations_page/assets/destinations/destinations.html" class="btn-back-secondary">
+            ← Back to Destinations
+          </a>
+
+        </div>
+      </aside>
+
+    </div>
+
+  </main>
+
+  <script>
+    (function initStaticPreferences() {
+      
+      let destNames = ["Jaipur", "Jodhpur", "Udaipur"];
+      let totalDays = 6;
+      let travellers = 2;
+      let startLocation = "Delhi (DEL)";
+      let departureDateStr = "";
+      let returnDateStr = "";
+      let avgBaseRate = 3200;
+
+      const destTitleMap = {
+        "jaipur": "Jaipur", "jodhpur": "Jodhpur", "udaipur": "Udaipur", "kerala": "Kerala Backwaters",
+        "munnar": "Munnar", "goa": "Goa", "chandigarh": "Chandigarh", "mussoorie": "Mussoorie",
+        "rishikesh": "Rishikesh", "kolkata": "Kolkata", "varanasi": "Varanasi", "mumbai": "Mumbai",
+        "delhi": "Delhi", "agra": "Agra", "pune": "Pune", "mahabaleshwar": "Mahabaleshwar",
+        "bangalore": "Bangalore", "mysore": "Mysore", "coorg": "Coorg", "ooty": "Ooty",
+        "pondicherry": "Pondicherry", "andaman-nicobar": "Andaman & Nicobar", "gokarna": "Gokarna",
+        "manali": "Manali", "kashmir": "Kashmir", "hampi": "Hampi", "varkala": "Varkala", "hyderabad": "Hyderabad"
+      };
+
+      try {
+        const storedDests = localStorage.getItem("desisafar_selected_destinations");
+        const storedDate = localStorage.getItem("desisafar_departure_date");
+        const storedRetDate = localStorage.getItem("desisafar_return_date");
+        const parsedDests = storedDests ? JSON.parse(storedDests) : [];
+        
+        if (!parsedDests || !Array.isArray(parsedDests) || parsedDests.length === 0 || !storedDate || !storedDate.trim()) {
+          alert("Please select at least 1 destination and a departure date before accessing preferences.");
+          window.location.href = "../destinations_page/assets/destinations/destinations.html";
+          return;
+        }
+        destNames = parsedDests.map(s => destTitleMap[String(s).toLowerCase()] || (String(s).charAt(0).toUpperCase() + String(s).slice(1)));
+
+        departureDateStr = storedDate;
+        if (storedRetDate) returnDateStr = storedRetDate;
+
+        const storedCity = localStorage.getItem("desisafar_start_city");
+        if (storedCity && storedCity.trim()) startLocation = storedCity.trim();
+
+        const storedTrav = localStorage.getItem("desisafar_travellers");
+        if (storedTrav) travellers = parseInt(storedTrav) || 2;
+
+        const storedDetails = localStorage.getItem("desisafar_trip_details");
+        if (storedDetails) {
+          const d = JSON.parse(storedDetails);
+          if (d.travellers) travellers = parseInt(d.travellers) || travellers;
+          if (d.start_location) startLocation = d.start_location;
+          if (d.total_days) totalDays = parseInt(d.total_days) || totalDays;
+          if (d.departure_date) departureDateStr = d.departure_date;
+          if (d.return_date) returnDateStr = d.return_date;
+        }
+      } catch (e) {
+        console.warn("Could not read localStorage:", e);
+      }
+
+      // Update banner header
+      const contextRouteTitle = document.querySelector(".context-route-title");
+      if (contextRouteTitle && destNames.length > 0) {
+        contextRouteTitle.innerHTML = destNames.map((name, i) => `<span>${name}</span>${i < destNames.length - 1 ? ' <span class="context-dot-divider">+</span> ' : ''}`).join('');
+      }
+
+      const contextMetaGroup = document.querySelector(".context-meta-group");
+      if (contextMetaGroup) {
+        let dateText = departureDateStr ? `${departureDateStr}` : "Upcoming";
+        if (departureDateStr && returnDateStr) {
+          dateText = `${departureDateStr} to ${returnDateStr}`;
+        }
+        contextMetaGroup.innerHTML = `<span> ${dateText} (${totalDays} Days)</span><span class="context-dot-divider">•</span><span> ${travellers} Traveller${travellers === 1 ? '' : 's'}</span>`;
+      }
+
+      const routeEl = document.getElementById("summaryRouteName");
+      if (routeEl) routeEl.textContent = destNames.join(" + ");
+
+      const travEl = document.getElementById("summaryTravellers");
+      if (travEl) travEl.textContent = travellers + " Travellers";
+
+      const origEl = document.getElementById("summaryOrigin");
+      if (origEl) origEl.textContent = startLocation;
+
+      // Pre-select preferences if previously saved
+      try {
+        const storedPref = localStorage.getItem("desisafar_preferences");
+        if (storedPref) {
+          const p = JSON.parse(storedPref);
+          if (p.budget_tier) {
+            const bEl = document.querySelector(`input[name="budget"][value="${p.budget_tier}"]`);
+            if (bEl) bEl.checked = true;
+          }
+          if (p.stay_type) {
+            const sEl = document.querySelector(`input[name="stay"][value="${p.stay_type}"]`);
+            if (sEl) sEl.checked = true;
+          }
+          if (p.diet) {
+            const dEl = document.querySelector(`input[name="diet"][value="${p.diet}"]`);
+            if (dEl) dEl.checked = true;
+          }
+          if (Array.isArray(p.vibes) && p.vibes.length > 0) {
+            document.querySelectorAll('input[name="vibe"]').forEach(el => el.checked = false);
+            p.vibes.forEach(v => {
+              const vEl = document.querySelector(`input[name="vibe"][value="${v}"]`);
+              if (vEl) vEl.checked = true;
+            });
+          }
+          if (Array.isArray(p.interests) && p.interests.length > 0) {
+            document.querySelectorAll('input[name="interest"]').forEach(el => el.checked = false);
+            p.interests.forEach(i => {
+              const iEl = document.querySelector(`input[name="interest"][value="${i}"]`);
+              if (iEl) iEl.checked = true;
+            });
+          }
+        }
+      } catch (e) {
+        console.warn("Could not pre-select preferences:", e);
+      }
+
+      const stayMultipliers = {
+        "hostel": 0.7,
+        "budget_hotel": 0.85,
+        "3_star": 1.0,
+        "4_star": 1.4,
+        "5_star": 2.2
+      };
+
+      const tierMultipliers = {
+        "budget": 0.75,
+        "standard": 1.0,
+        "premium": 1.35,
+        "luxury": 2.1
+      };
+
+      const tierTitles = {
+        "budget": "Budget-Friendly",
+        "standard": "Standard",
+        "premium": "Premium",
+        "luxury": "Luxury"
+      };
+
+      const stayTitles = {
+        "hostel": "Hostel",
+        "budget_hotel": "Budget Hotel",
+        "3_star": "3-Star",
+        "4_star": "4-Star",
+        "5_star": "5-Star"
+      };
+
+      const dietTitles = {
+        "no_preference": "No Preference",
+        "vegetarian": "Vegetarian",
+        "non_vegetarian": "Non-Vegetarian",
+        "vegan": "Vegan"
+      };
+
+      function updateLiveEstimates() {
+        const stayEl = document.querySelector('input[name="stay"]:checked');
+        const selectedStay = stayEl ? stayEl.value : "3_star";
+        const stayMult = stayMultipliers[selectedStay] || 1.0;
+
+        const budgetEl = document.querySelector('input[name="budget"]:checked');
+        const selectedBudget = budgetEl ? budgetEl.value : "standard";
+
+        const dietEl = document.querySelector('input[name="diet"]:checked');
+        const selectedDiet = dietEl ? dietEl.value : "no_preference";
+
+        const vibeChecked = Array.from(document.querySelectorAll('input[name="vibe"]:checked')).map(el => el.value);
+
+        let currentTierTotal = 0;
+        let currentTierPerson = 0;
+
+        Object.keys(tierMultipliers).forEach(tierCode => {
+          const tierMult = tierMultipliers[tierCode];
+          const compMult = (tierMult * 0.6) + (stayMult * 0.4);
+          const rawTotal = avgBaseRate * totalDays * travellers * compMult;
+          const tCost = Math.max(5000, Math.round(rawTotal / 100) * 100);
+          const tLower = Math.round((tCost * 0.88) / 100) * 100;
+          const tUpper = Math.round((tCost * 1.15) / 100) * 100;
+          const tPerson = Math.round(tCost / travellers);
+
+          if (tierCode === selectedBudget) {
+            currentTierTotal = tCost;
+            currentTierPerson = tPerson;
+          }
+
+          const rangeEl = document.getElementById("price-range-" + tierCode);
+          const personEl = document.getElementById("price-person-" + tierCode);
+
+          if (rangeEl) {
+            rangeEl.textContent = `~ ₹${tLower.toLocaleString('en-IN')} – ₹${tUpper.toLocaleString('en-IN')}`;
+          }
+          if (personEl) {
+            personEl.textContent = `₹${tPerson.toLocaleString('en-IN')} / person`;
+          }
+        });
+
+        const snapVibe = document.getElementById("snapshotVibe");
+        if (snapVibe) {
+          if (vibeChecked.length > 0) {
+            snapVibe.textContent = vibeChecked.map(v => v.charAt(0).toUpperCase() + v.slice(1)).join(" & ");
+          } else {
+            snapVibe.textContent = "None Selected";
+          }
+        }
+
+        const snapBudget = document.getElementById("snapshotBudget");
+        if (snapBudget) snapBudget.textContent = tierTitles[selectedBudget] || "Standard";
+
+        const snapStay = document.getElementById("snapshotStay");
+        if (snapStay) snapStay.textContent = stayTitles[selectedStay] || "3-Star";
+
+        const snapDiet = document.getElementById("snapshotDiet");
+        if (snapDiet) snapDiet.textContent = dietTitles[selectedDiet] || "No Preference";
+
+        const snapCost = document.getElementById("snapshotCost");
+        if (snapCost) {
+          snapCost.textContent = `₹${currentTierTotal.toLocaleString('en-IN')} (₹${currentTierPerson.toLocaleString('en-IN')}/p)`;
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", updateLiveEstimates);
+      } else {
+        updateLiveEstimates();
+      }
+
+      document.addEventListener("change", function(e) {
+        if (e.target && (e.target.name === "budget" || e.target.name === "stay" || e.target.name === "diet" || e.target.name === "vibe" || e.target.name === "interest")) {
+          updateLiveEstimates();
+        }
+      });
+
+      document.addEventListener("click", function(e) {
+        if (e.target && e.target.tagName === "INPUT" && (e.target.type === "radio" || e.target.type === "checkbox")) {
+          setTimeout(updateLiveEstimates, 10);
+        }
+      });
+
+      document.querySelectorAll(".btn-generate-cta").forEach(function(btn) {
+        btn.addEventListener("click", function(e) {
+          e.preventDefault();
+          const budgetEl = document.querySelector('input[name="budget"]:checked');
+          const budget = budgetEl ? budgetEl.value : "standard";
+
+          const stayEl = document.querySelector('input[name="stay"]:checked');
+          const stay = stayEl ? stayEl.value : "3_star";
+
+          const dietEl = document.querySelector('input[name="diet"]:checked');
+          const diet = dietEl ? dietEl.value : "no_preference";
+
+          const vibes = Array.from(document.querySelectorAll('input[name="vibe"]:checked')).map(function(el) { return el.value; });
+          const interests = Array.from(document.querySelectorAll('input[name="interest"]:checked')).map(function(el) { return el.value; });
+
+          try {
+            localStorage.setItem("desisafar_preferences", JSON.stringify({
+              budget_tier: budget,
+              stay_type: stay,
+              diet: diet,
+              vibes: vibes,
+              interests: interests,
+              dining: []
+            }));
+          } catch(err) {}
+
+          window.location.href = "../page 4/index4.html";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
